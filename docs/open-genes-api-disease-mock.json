@@ -1,0 +1,3524 @@
+[
+  {
+    "id": "1",
+    "icd_code": "E78.0",
+    "name": "Hypercholesterolemia, familial",
+    "icd_name": "Pure hypercholesterolaemia"
+  },
+  {
+    "id": "2",
+    "icd_code": "E34.3",
+    "name": "Growth hormone deficiency, isolated partial",
+    "icd_name": "Short stature, not elsewhere classified"
+  },
+  {
+    "id": "3",
+    "icd_code": "E34.3",
+    "name": "Laron syndrome",
+    "icd_name": "Short stature, not elsewhere classified"
+  },
+  {
+    "id": "4",
+    "icd_code": "E34.3",
+    "name": "Growth hormone insensitivity, partial",
+    "icd_name": "Short stature, not elsewhere classified"
+  },
+  {
+    "id": "5",
+    "icd_code": "E23.0",
+    "name": "Pituitary hormone deficiency, combined",
+    "icd_name": "Hypopituitarism"
+  },
+  {
+    "id": "6",
+    "icd_code": "C97",
+    "name": "Li-fraumeni syndrome",
+    "icd_name": "Malignant neoplasms of independent (primary) multiple sites"
+  },
+  {
+    "id": "7",
+    "icd_code": "C22.2",
+    "name": "Hepatocellular carcinoma",
+    "icd_name": "Malignant neoplasm: Hepatoblastoma"
+  },
+  {
+    "id": "8",
+    "icd_code": "D33.0",
+    "name": "Papilloma of choroid plexus",
+    "icd_name": "Benign neoplasm: Brain, supratentorial"
+  },
+  {
+    "id": "9",
+    "icd_code": "C44",
+    "name": "Basal cell carcinoma, susceptibility to, 7",
+    "icd_name": "Other malignant neoplasms of skin"
+  },
+  {
+    "id": "10",
+    "icd_code": "C41.9",
+    "name": "Osteogenic sarcoma",
+    "icd_name": "Malignant neoplasm: Bone and articular cartilage, unspecified"
+  },
+  {
+    "id": "11",
+    "icd_code": "C50.0",
+    "name": "Breast cancer",
+    "icd_name": "Malignant neoplasm: Nipple and areola"
+  },
+  {
+    "id": "12",
+    "icd_code": "C25",
+    "name": "Pancreatic cancer",
+    "icd_name": "Malignant neoplasm of pancreas"
+  },
+  {
+    "id": "13",
+    "icd_code": "C74.0",
+    "name": "Adrenocortical carcinoma, hereditary",
+    "icd_name": "Malignant neoplasm: Cortex of adrenal gland"
+  },
+  {
+    "id": "14",
+    "icd_code": "C71",
+    "name": "Glioma",
+    "icd_name": "Malignant neoplasm of brain"
+  },
+  {
+    "id": "15",
+    "icd_code": "C11.0",
+    "name": "Nasopharyngeal carcinoma",
+    "icd_name": "Malignant neoplasm: Superior wall of nasopharynx"
+  },
+  {
+    "id": "16",
+    "icd_code": null,
+    "name": "Lymphoma, non-hodgkin, familial",
+    "icd_name": null
+  },
+  {
+    "id": "17",
+    "icd_code": "C15-C26",
+    "name": "Colorectal cancer",
+    "icd_name": "Malignant neoplasms of digestive organs"
+  },
+  {
+    "id": "18",
+    "icd_code": "D61.0",
+    "name": "Pulmonary fibrosis and/or bone marrow failure, telomere-related",
+    "icd_name": "Constitutional aplastic anaemia"
+  },
+  {
+    "id": "19",
+    "icd_code": "Q82.8",
+    "name": "Dyskeratosis congenita",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "20",
+    "icd_code": "J84.1",
+    "name": "Pulmonary fibrosis, idiopathic",
+    "icd_name": "Other interstitial pulmonary diseases with fibrosis"
+  },
+  {
+    "id": "21",
+    "icd_code": "C43.0",
+    "name": "Melanoma, cutaneous malignant",
+    "icd_name": "Malignant neoplasm: Malignant melanoma of lip"
+  },
+  {
+    "id": "22",
+    "icd_code": "C92.0",
+    "name": "Leukemia, acute myeloid",
+    "icd_name": "Acute myeloblastic leukaemia [AML]"
+  },
+  {
+    "id": "23",
+    "icd_code": "G11.3",
+    "name": "Ataxia-telangiectasia",
+    "icd_name": "Cerebellar ataxia with defective DNA repair"
+  },
+  {
+    "id": "24",
+    "icd_code": "Q43.1",
+    "name": "Hirschsprung disease",
+    "icd_name": "Hirschsprung disease"
+  },
+  {
+    "id": "25",
+    "icd_code": "G30.0",
+    "name": "Alzheimer disease",
+    "icd_name": "Alzheimer disease with early onset"
+  },
+  {
+    "id": "26",
+    "icd_code": "D69.1",
+    "name": "Bleeding disorder, platelet-type",
+    "icd_name": "Qualitative platelet defects"
+  },
+  {
+    "id": "27",
+    "icd_code": null,
+    "name": "Trichothiodystrophy",
+    "icd_name": null
+  },
+  {
+    "id": "28",
+    "icd_code": "Q82.1",
+    "name": "Xeroderma pigmentosum, complementation group d",
+    "icd_name": "Xeroderma pigmentosum"
+  },
+  {
+    "id": "29",
+    "icd_code": "Q87.1",
+    "name": "Cerebrooculofacioskeletal syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "30",
+    "icd_code": "Q87.1",
+    "name": "Cockayne syndrome a",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "31",
+    "icd_code": null,
+    "name": "Uv-sensitive syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "32",
+    "icd_code": "E34.8",
+    "name": "Werner syndrome",
+    "icd_name": "Other specified endocrine disorders"
+  },
+  {
+    "id": "33",
+    "icd_code": "I42.0",
+    "name": "Dilated cardiomyopathy",
+    "icd_name": "Dilated cardiomyopathy"
+  },
+  {
+    "id": "34",
+    "icd_code": "G60.0",
+    "name": "Charcot-marie-tooth disease",
+    "icd_name": "Hereditary motor and sensory neuropathy"
+  },
+  {
+    "id": "35",
+    "icd_code": "G71.0",
+    "name": "Muscular dystrophy, limb-girdle, autosomal dominant",
+    "icd_name": "Muscular dystrophy"
+  },
+  {
+    "id": "36",
+    "icd_code": "I42.0",
+    "name": "Cardiomyopathy, dilated, with hypergonadotropic hypogonadism",
+    "icd_name": "Dilated cardiomyopathy"
+  },
+  {
+    "id": "37",
+    "icd_code": "Q87.5",
+    "name": "Mandibuloacral dysplasia with lipodystrophy",
+    "icd_name": "Other congenital malformation syndromes with other skeletal changes"
+  },
+  {
+    "id": "38",
+    "icd_code": "Q87.2",
+    "name": "Heart-hand syndrome, slovenian type",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "39",
+    "icd_code": "I47.2",
+    "name": "Ventricular tachycardia, catecholaminergic polymorphic",
+    "icd_name": "Ventricular tachycardia"
+  },
+  {
+    "id": "40",
+    "icd_code": "E34.8",
+    "name": "Progeria",
+    "icd_name": "Other specified endocrine disorders"
+  },
+  {
+    "id": "41",
+    "icd_code": "G71.2",
+    "name": "Muscular dystrophy, congenital, lmna-related",
+    "icd_name": "Congenital myopathies"
+  },
+  {
+    "id": "42",
+    "icd_code": "Q82.8",
+    "name": "Restrictive dermopathy, lethal",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "43",
+    "icd_code": "E88.1",
+    "name": "Lipodystrophy, familial partial",
+    "icd_name": "Lipodystrophy, not elsewhere classified"
+  },
+  {
+    "id": "44",
+    "icd_code": "G71.0",
+    "name": "Emery-dreifuss muscular dystrophy",
+    "icd_name": "Muscular dystrophy"
+  },
+  {
+    "id": "45",
+    "icd_code": "E34.3",
+    "name": "Insulin-like growth factor i, resistance to",
+    "icd_name": "Short stature, not elsewhere classified"
+  },
+  {
+    "id": "46",
+    "icd_code": "M11.2",
+    "name": "Tumoral calcinosis, hyperphosphatemic, familial",
+    "icd_name": "Other chondrocalcinosis"
+  },
+  {
+    "id": "47",
+    "icd_code": "Q87.1",
+    "name": "Leopard syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "48",
+    "icd_code": "Q78.4",
+    "name": "Metachondromatosis",
+    "icd_name": "Enchondromatosis"
+  },
+  {
+    "id": "49",
+    "icd_code": "Q87.1",
+    "name": "Noonan syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "50",
+    "icd_code": "C93.3",
+    "name": "Juvenile myelomonocytic leukemia",
+    "icd_name": "Juvenile myelomonocytic leukaemia"
+  },
+  {
+    "id": "51",
+    "icd_code": "D83.0",
+    "name": "Immunodeficiency, common variable",
+    "icd_name": "Common variable immunodeficiency with predominant abnormalities of B-cell numbers and function"
+  },
+  {
+    "id": "52",
+    "icd_code": "D82.8",
+    "name": "Growth hormone insensitivity with immunodeficiency",
+    "icd_name": "Immunodeficiency associated with other specified major defects"
+  },
+  {
+    "id": "53",
+    "icd_code": "D82.4",
+    "name": "Hyper-ige recurrent infection syndrome, autosomal dominant",
+    "icd_name": "Hyperimmunoglobulin E [IgE] syndrome"
+  },
+  {
+    "id": "54",
+    "icd_code": "M35.8",
+    "name": "Autoimmune disease, multisystem, infantile-onset",
+    "icd_name": "Other specified systemic involvement of connective tissue"
+  },
+  {
+    "id": "55",
+    "icd_code": null,
+    "name": "Schizophrenia 6",
+    "icd_name": null
+  },
+  {
+    "id": "56",
+    "icd_code": "E23.0",
+    "name": "Kowarski syndrome",
+    "icd_name": "Hypopituitarism"
+  },
+  {
+    "id": "57",
+    "icd_code": "E23.0",
+    "name": "Isolated growth hormone deficiency, type ii",
+    "icd_name": "Hypopituitarism"
+  },
+  {
+    "id": "58",
+    "icd_code": "E23.0",
+    "name": "Isolated growth hormone deficiency, type ia",
+    "icd_name": "Hypopituitarism"
+  },
+  {
+    "id": "59",
+    "icd_code": "E23.0",
+    "name": "Isolated growth hormone deficiency, type ib",
+    "icd_name": "Hypopituitarism"
+  },
+  {
+    "id": "60",
+    "icd_code": "D81.2",
+    "name": "Severe combined immunodeficiency, autosomal recessive, t cell-negative, b cell-positive, nk cell-positive",
+    "icd_name": "Severe combined immunodeficiency [SCID] with low or normal B-cell numbers"
+  },
+  {
+    "id": "61",
+    "icd_code": "E34.3",
+    "name": "Insulin-like growth factor i deficiency",
+    "icd_name": "Short stature, not elsewhere classified"
+  },
+  {
+    "id": "62",
+    "icd_code": "Q87.1",
+    "name": "Growth restriction, severe, with distinctive facies",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "63",
+    "icd_code": "P70.2",
+    "name": "Diabetes mellitus, permanent neonatal",
+    "icd_name": "Neonatal diabetes mellitus"
+  },
+  {
+    "id": "64",
+    "icd_code": null,
+    "name": "Diabetes mellitus, insulin-dependent, 2",
+    "icd_name": null
+  },
+  {
+    "id": "65",
+    "icd_code": "E13",
+    "name": "Maturity-onset diabetes of the young, type 10",
+    "icd_name": "Other specified diabetes mellitus"
+  },
+  {
+    "id": "66",
+    "icd_code": null,
+    "name": "Hyperproinsulinemia",
+    "icd_name": null
+  },
+  {
+    "id": "67",
+    "icd_code": "G60.8",
+    "name": "Hereditary sensory and autonomic neuropathy",
+    "icd_name": "Other hereditary and idiopathic neuropathies"
+  },
+  {
+    "id": "68",
+    "icd_code": null,
+    "name": "Diabetes mellitus, noninsulin-dependent",
+    "icd_name": null
+  },
+  {
+    "id": "69",
+    "icd_code": null,
+    "name": "Schizophrenia",
+    "icd_name": null
+  },
+  {
+    "id": "70",
+    "icd_code": "Q87.3",
+    "name": "Proteus syndrome",
+    "icd_name": "Congenital malformation syndromes involving early overgrowth"
+  },
+  {
+    "id": "71",
+    "icd_code": "Q87.8",
+    "name": "Cowden disease",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "72",
+    "icd_code": null,
+    "name": "Ovarian cancer",
+    "icd_name": null
+  },
+  {
+    "id": "73",
+    "icd_code": "Q87.8",
+    "name": "Costello syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "74",
+    "icd_code": null,
+    "name": "Bladder cancer",
+    "icd_name": null
+  },
+  {
+    "id": "75",
+    "icd_code": "Q85.8",
+    "name": "Schimmelpenning-feuerstein-mims syndrome",
+    "icd_name": "Other phakomatoses, not elsewhere classified"
+  },
+  {
+    "id": "76",
+    "icd_code": "Q25.3",
+    "name": "Supravalvular aortic stenosis",
+    "icd_name": "Stenosis of aorta"
+  },
+  {
+    "id": "77",
+    "icd_code": "D23.4",
+    "name": "Nevus, epidermal",
+    "icd_name": "Benign neoplasm: Skin of scalp and neck"
+  },
+  {
+    "id": "78",
+    "icd_code": "Q82.5",
+    "name": "Melanocytic nevus syndrome, congenital",
+    "icd_name": "Congenital non-neoplastic naevus"
+  },
+  {
+    "id": "79",
+    "icd_code": "C83.7",
+    "name": "Burkitt lymphoma",
+    "icd_name": "Burkitt lymphoma"
+  },
+  {
+    "id": "80",
+    "icd_code": "C12",
+    "name": "Squamous cell carcinoma, head and neck",
+    "icd_name": "Malignant neoplasm of piriform sinus"
+  },
+  {
+    "id": "81",
+    "icd_code": null,
+    "name": "Lung cancer",
+    "icd_name": null
+  },
+  {
+    "id": "82",
+    "icd_code": null,
+    "name": "Neonatal inflammatory skin and bowel disease",
+    "icd_name": null
+  },
+  {
+    "id": "83",
+    "icd_code": null,
+    "name": "Gastric cancer",
+    "icd_name": null
+  },
+  {
+    "id": "84",
+    "icd_code": "E34.8",
+    "name": "Donohue syndrome",
+    "icd_name": "Other specified endocrine disorders"
+  },
+  {
+    "id": "85",
+    "icd_code": "E13",
+    "name": "Pineal hyperplasia, insulin-resistant diabetes mellitus, and somatic abnormalities",
+    "icd_name": "Other specified diabetes mellitus"
+  },
+  {
+    "id": "86",
+    "icd_code": "E13",
+    "name": "Diabetes mellitus, insulin-resistant, with acanthosis nigricans",
+    "icd_name": "Other specified diabetes mellitus"
+  },
+  {
+    "id": "87",
+    "icd_code": "E16.1",
+    "name": "Hyperinsulinemia hypoglycemia",
+    "icd_name": "Other hypoglycaemia"
+  },
+  {
+    "id": "88",
+    "icd_code": "Q87.8",
+    "name": "Nijmegen breakage syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "89",
+    "icd_code": "D61.0",
+    "name": "Aplastic anemia",
+    "icd_name": "Constitutional aplastic anaemia"
+  },
+  {
+    "id": "90",
+    "icd_code": "C91.0",
+    "name": "Leukemia, acute lymphoblastic",
+    "icd_name": "Acute lymphoblastic leukaemia [ALL]"
+  },
+  {
+    "id": "91",
+    "icd_code": "D32.9",
+    "name": "Meningioma, familial, susceptibility to",
+    "icd_name": "Benign neoplasm: Meninges, unspecified"
+  },
+  {
+    "id": "92",
+    "icd_code": "C49.9",
+    "name": "Dermatofibrosarcoma protuberans",
+    "icd_name": "Malignant neoplasm: Connective and soft tissue, unspecified"
+  },
+  {
+    "id": "93",
+    "icd_code": "G23.8",
+    "name": "Basal ganglia calcification, idiopathic",
+    "icd_name": "Other specified degenerative diseases of basal ganglia"
+  },
+  {
+    "id": "94",
+    "icd_code": "E83.4",
+    "name": "Hypomagnesemia",
+    "icd_name": "Disorders of magnesium metabolism"
+  },
+  {
+    "id": "95",
+    "icd_code": null,
+    "name": "Combined immunodeficiency, x-linked",
+    "icd_name": null
+  },
+  {
+    "id": "96",
+    "icd_code": "D81.2",
+    "name": "Severe combined immunodeficiency, x-linked",
+    "icd_name": "Severe combined immunodeficiency [SCID] with low or normal B-cell numbers"
+  },
+  {
+    "id": "97",
+    "icd_code": "D48.1",
+    "name": "Infantile myofibromatosis",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Connective and other soft tissue"
+  },
+  {
+    "id": "98",
+    "icd_code": "D47.1",
+    "name": "Myeloproliferative disorder, chronic, with eosinophilia",
+    "icd_name": "Chronic myeloproliferative disease"
+  },
+  {
+    "id": "99",
+    "icd_code": "E34.8",
+    "name": "Premature aging syndrome, penttinen type",
+    "icd_name": "Other specified endocrine disorders"
+  },
+  {
+    "id": "100",
+    "icd_code": null,
+    "name": "Kosaki overgrowth syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "101",
+    "icd_code": "C94.0",
+    "name": "Erythroleukemia, familial",
+    "icd_name": "Acute erythroid leukaemia"
+  },
+  {
+    "id": "102",
+    "icd_code": "D75.0",
+    "name": "Erythrocytosis, familial",
+    "icd_name": "Familial erythrocytosis"
+  },
+  {
+    "id": "103",
+    "icd_code": "D47.9",
+    "name": "Autoimmune lymphoproliferative syndrome, type iii",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue, unspecified"
+  },
+  {
+    "id": "104",
+    "icd_code": "C74.1",
+    "name": "Pheochromocytoma",
+    "icd_name": "Malignant neoplasm: Medulla of adrenal gland"
+  },
+  {
+    "id": "105",
+    "icd_code": "G47.3",
+    "name": "Central hypoventilation syndrome, congenital",
+    "icd_name": "Sleep apnoea"
+  },
+  {
+    "id": "106",
+    "icd_code": "D44.8",
+    "name": "Multiple endocrine neoplasia",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Pluriglandular involvement"
+  },
+  {
+    "id": "107",
+    "icd_code": "Q60.1",
+    "name": "Renal hypodysplasia/aplasia 1",
+    "icd_name": "Renal agenesis, bilateral"
+  },
+  {
+    "id": "108",
+    "icd_code": "D44.8",
+    "name": "Thyroid carcinoma, familial medullary",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Pluriglandular involvement"
+  },
+  {
+    "id": "109",
+    "icd_code": "D89.8",
+    "name": "Autoinflammation, antibody deficiency, and immune dysregulation, plcg2-associated",
+    "icd_name": "Other specified disorders involving the immune mechanism, not elsewhere classified"
+  },
+  {
+    "id": "110",
+    "icd_code": "L50.2",
+    "name": "Familial cold autoinflammatory syndrome",
+    "icd_name": "Urticaria due to cold and heat"
+  },
+  {
+    "id": "111",
+    "icd_code": "Q87.8",
+    "name": "Peroxisome biogenesis disorder",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "112",
+    "icd_code": "Q77.3",
+    "name": "Rhizomelic chondrodysplasia punctata",
+    "icd_name": "Chondrodysplasia punctata"
+  },
+  {
+    "id": "113",
+    "icd_code": "C25",
+    "name": "Pancreatic cancer, susceptibility to, 4",
+    "icd_name": "Malignant neoplasm of pancreas"
+  },
+  {
+    "id": "114",
+    "icd_code": "D61.0",
+    "name": "Fanconi anemia",
+    "icd_name": "Constitutional aplastic anaemia"
+  },
+  {
+    "id": "115",
+    "icd_code": "C50",
+    "name": "Breast-ovarian cancer, familial, susceptibility to",
+    "icd_name": "Malignant neoplasm of breast"
+  },
+  {
+    "id": "116",
+    "icd_code": "Q87.8",
+    "name": "Vacterl association with hydrocephalus",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "117",
+    "icd_code": null,
+    "name": "Macrocephaly/autism syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "118",
+    "icd_code": "C61",
+    "name": "Prostate cancer",
+    "icd_name": "Malignant neoplasm of prostate"
+  },
+  {
+    "id": "119",
+    "icd_code": null,
+    "name": "Bannayan-riley-ruvalcaba syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "120",
+    "icd_code": null,
+    "name": "Endometrial cancer",
+    "icd_name": null
+  },
+  {
+    "id": "121",
+    "icd_code": "Q87.2",
+    "name": "Rubinstein-taybi syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "122",
+    "icd_code": "Q35.1",
+    "name": "Cleft palate, isolated",
+    "icd_name": "Cleft hard palate"
+  },
+  {
+    "id": "123",
+    "icd_code": "Q82.2",
+    "name": "Bloom syndrome",
+    "icd_name": "Mastocytosis"
+  },
+  {
+    "id": "124",
+    "icd_code": "G71.8",
+    "name": "Inclusion body myopathy/paget disease/frontotemporal dementia",
+    "icd_name": "Other primary disorders of muscles"
+  },
+  {
+    "id": "125",
+    "icd_code": "G12.2",
+    "name": "Amyotrophic lateral sclerosis",
+    "icd_name": "Motor neuron disease"
+  },
+  {
+    "id": "126",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial dna depletion syndrome",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "127",
+    "icd_code": "H49.4",
+    "name": "Progressive external ophthalmoplegia with mtdna deletions",
+    "icd_name": "Progressive external ophthalmoplegia"
+  },
+  {
+    "id": "128",
+    "icd_code": "G31.8",
+    "name": "Leigh syndrome",
+    "icd_name": "Other specified degenerative diseases of nervous system"
+  },
+  {
+    "id": "129",
+    "icd_code": "G71.3",
+    "name": "Sensory ataxic neuropathy, dysarthria, and ophthalmoparesis",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "130",
+    "icd_code": "E25.8",
+    "name": "Glucocorticoid resistance, generalized",
+    "icd_name": "Other adrenogenital disorders"
+  },
+  {
+    "id": "131",
+    "icd_code": null,
+    "name": "Microvascular complications of diabetes",
+    "icd_name": null
+  },
+  {
+    "id": "132",
+    "icd_code": "C25",
+    "name": "Pancreatic cancer, susceptibility to, 2",
+    "icd_name": "Malignant neoplasm of pancreas"
+  },
+  {
+    "id": "133",
+    "icd_code": "C64",
+    "name": "Wilms tumor",
+    "icd_name": "Malignant neoplasm of kidney, except renal pelvis"
+  },
+  {
+    "id": "134",
+    "icd_code": "C71.6",
+    "name": "Medulloblastoma",
+    "icd_name": "Malignant neoplasm: Cerebellum"
+  },
+  {
+    "id": "135",
+    "icd_code": "G25.8",
+    "name": "Mirror movements",
+    "icd_name": "Other specified extrapyramidal and movement disorders"
+  },
+  {
+    "id": "136",
+    "icd_code": "B50.0",
+    "name": "Malaria, susceptibility to",
+    "icd_name": "Plasmodium falciparum malaria with cerebral complications"
+  },
+  {
+    "id": "137",
+    "icd_code": null,
+    "name": "Migraine with or without aura, susceptibility to, 1",
+    "icd_name": null
+  },
+  {
+    "id": "138",
+    "icd_code": null,
+    "name": "Asthma, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "139",
+    "icd_code": "E84.0",
+    "name": "Cystic fibrosis",
+    "icd_name": "Cystic fibrosis with pulmonary manifestations"
+  },
+  {
+    "id": "140",
+    "icd_code": "Q78.3",
+    "name": "Camurati-engelmann disease",
+    "icd_name": "Progressive diaphyseal dysplasia"
+  },
+  {
+    "id": "141",
+    "icd_code": null,
+    "name": "Macular degeneration, age-related",
+    "icd_name": null
+  },
+  {
+    "id": "142",
+    "icd_code": "Q87.1",
+    "name": "Cockayne syndrome b",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "143",
+    "icd_code": null,
+    "name": "De sanctis-cacchione syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "144",
+    "icd_code": "C62.9",
+    "name": "Testicular germ cell tumor",
+    "icd_name": "Malignant neoplasm: Testis, unspecified"
+  },
+  {
+    "id": "145",
+    "icd_code": "Q85.8",
+    "name": "Peutz-jeghers syndrome",
+    "icd_name": "Other phakomatoses, not elsewhere classified"
+  },
+  {
+    "id": "146",
+    "icd_code": "G11.3",
+    "name": "Ataxia, early-onset, with oculomotor apraxia and hypoalbuminemia",
+    "icd_name": "Cerebellar ataxia with defective DNA repair"
+  },
+  {
+    "id": "147",
+    "icd_code": "G10",
+    "name": "Huntington disease",
+    "icd_name": "Huntington disease"
+  },
+  {
+    "id": "148",
+    "icd_code": "D84.8",
+    "name": "Immunodeficiency-centromeric instability-facial anomalies",
+    "icd_name": "Other specified immunodeficiencies"
+  },
+  {
+    "id": "149",
+    "icd_code": "Q04.3",
+    "name": "Lissencephaly",
+    "icd_name": "Other reduction deformities of brain"
+  },
+  {
+    "id": "150",
+    "icd_code": "G11.8",
+    "name": "Spinocerebellar ataxia",
+    "icd_name": "Other hereditary ataxias"
+  },
+  {
+    "id": "151",
+    "icd_code": "Q82.1",
+    "name": "Xeroderma pigmentosum, complementation group b",
+    "icd_name": "Xeroderma pigmentosum"
+  },
+  {
+    "id": "152",
+    "icd_code": "D81.1",
+    "name": "Immunodeficiency 26 with or without neurologic abnormalities",
+    "icd_name": "Severe combined immunodeficiency [SCID] with low T- and B-cell numbers"
+  },
+  {
+    "id": "153",
+    "icd_code": "E80.3",
+    "name": "Acatalasemia",
+    "icd_name": "Defects of catalase and peroxidase"
+  },
+  {
+    "id": "154",
+    "icd_code": "Q87.1",
+    "name": "Xeroderma pigmentosum, complementation group g",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "155",
+    "icd_code": "E34.5",
+    "name": "Androgen insensitivity syndrome",
+    "icd_name": "Androgen resistance syndrome"
+  },
+  {
+    "id": "156",
+    "icd_code": "Q54.2",
+    "name": "Hypospadias",
+    "icd_name": "Hypospadias, penoscrotal"
+  },
+  {
+    "id": "157",
+    "icd_code": "E34.5",
+    "name": "Androgen insensitivity, partial",
+    "icd_name": "Androgen resistance syndrome"
+  },
+  {
+    "id": "158",
+    "icd_code": "G12.2",
+    "name": "Spinal and bulbar muscular atrophy, x-linked 1",
+    "icd_name": "Motor neuron disease"
+  },
+  {
+    "id": "159",
+    "icd_code": "G11.3",
+    "name": "Ataxia-telangiectasia-like disorder",
+    "icd_name": "Cerebellar ataxia with defective DNA repair"
+  },
+  {
+    "id": "160",
+    "icd_code": "D47.9",
+    "name": "Autoimmune lymphoproliferative syndrome",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue, unspecified"
+  },
+  {
+    "id": "161",
+    "icd_code": "D12.6",
+    "name": "Colorectal cancer, susceptibility to, 10",
+    "icd_name": "Benign neoplasm: Colon, unspecified"
+  },
+  {
+    "id": "162",
+    "icd_code": "E34.8",
+    "name": "Mandibular hypoplasia, deafness, progeroid features, and lipodystrophy syndrome",
+    "icd_name": "Other specified endocrine disorders"
+  },
+  {
+    "id": "163",
+    "icd_code": "C34.9",
+    "name": "Small cell cancer of the lung",
+    "icd_name": "Malignant neoplasm: Bronchus or lung, unspecified"
+  },
+  {
+    "id": "164",
+    "icd_code": "C69.2",
+    "name": "Retinoblastoma",
+    "icd_name": "Malignant neoplasm: Retina"
+  },
+  {
+    "id": "165",
+    "icd_code": "C49.9",
+    "name": "Rhabdomyosarcoma 2",
+    "icd_name": "Malignant neoplasm: Connective and soft tissue, unspecified"
+  },
+  {
+    "id": "166",
+    "icd_code": "Q82.1",
+    "name": "Xeroderma pigmentosum, complementation group a",
+    "icd_name": "Xeroderma pigmentosum"
+  },
+  {
+    "id": "167",
+    "icd_code": "Q82.8",
+    "name": "Rothmund-thomson syndrome",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "168",
+    "icd_code": "Q87.1",
+    "name": "Rapadilino syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "169",
+    "icd_code": "Q75.0",
+    "name": "Baller-gerold syndrome",
+    "icd_name": "Craniosynostosis"
+  },
+  {
+    "id": "170",
+    "icd_code": "G31.8",
+    "name": "Coenzyme q10 deficiency, primary",
+    "icd_name": "Other specified degenerative diseases of nervous system"
+  },
+  {
+    "id": "171",
+    "icd_code": "G71.1",
+    "name": "Episodic ataxia",
+    "icd_name": "Myotonic disorders"
+  },
+  {
+    "id": "172",
+    "icd_code": "G43.1",
+    "name": "Migraine, familial hemiplegic, 1",
+    "icd_name": "Migraine with aura [classical migraine]"
+  },
+  {
+    "id": "173",
+    "icd_code": "Q87.8",
+    "name": "Donnai-barrow syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "174",
+    "icd_code": "E88.8",
+    "name": "Combined oxidative phosphorylation deficiency",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "175",
+    "icd_code": "H90.3",
+    "name": "Auditory neuropathy",
+    "icd_name": "Sensorineural hearing loss, bilateral"
+  },
+  {
+    "id": "176",
+    "icd_code": "H90.3",
+    "name": "Deafness, x-linked",
+    "icd_name": "Sensorineural hearing loss, bilateral"
+  },
+  {
+    "id": "177",
+    "icd_code": null,
+    "name": "Parkinson disease",
+    "icd_name": null
+  },
+  {
+    "id": "178",
+    "icd_code": "G31.8",
+    "name": "Neurodegeneration with optic atrophy, childhood-onset",
+    "icd_name": "Other specified degenerative diseases of nervous system"
+  },
+  {
+    "id": "179",
+    "icd_code": "E85.4+",
+    "name": "Cerebral amyloid angiopathy, app-related",
+    "icd_name": null
+  },
+  {
+    "id": "180",
+    "icd_code": "D76.3",
+    "name": "Sea-blue histiocyte disease",
+    "icd_name": "Other histiocytosis syndromes"
+  },
+  {
+    "id": "181",
+    "icd_code": null,
+    "name": "Major depressive disorder",
+    "icd_name": null
+  },
+  {
+    "id": "182",
+    "icd_code": "G30.0",
+    "name": "Alzheimer disease 2",
+    "icd_name": "Alzheimer disease with early onset"
+  },
+  {
+    "id": "183",
+    "icd_code": "N07.8",
+    "name": "Lipoprotein glomerulopathy",
+    "icd_name": "Hereditary nephropathy, not elsewhere classified : other"
+  },
+  {
+    "id": "184",
+    "icd_code": null,
+    "name": "Alpha-2-macroglobulin deficiency",
+    "icd_name": null
+  },
+  {
+    "id": "185",
+    "icd_code": "D47.7",
+    "name": "Kaposi sarcoma, susceptibility to",
+    "icd_name": "Other specified neoplasms of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue"
+  },
+  {
+    "id": "186",
+    "icd_code": "M08.2",
+    "name": "Rheumatoid arthritis, systemic juvenile",
+    "icd_name": "Juvenile arthritis with systemic onset"
+  },
+  {
+    "id": "187",
+    "icd_code": "Q28.2",
+    "name": "Arteriovenous malformations of the brain",
+    "icd_name": "Arteriovenous malformation of cerebral vessels"
+  },
+  {
+    "id": "188",
+    "icd_code": null,
+    "name": "Inflammatory bowel disease",
+    "icd_name": null
+  },
+  {
+    "id": "189",
+    "icd_code": "D64.0",
+    "name": "Anemia, sideroblastic",
+    "icd_name": "Hereditary sideroblastic anaemia"
+  },
+  {
+    "id": "190",
+    "icd_code": null,
+    "name": "Even-plus syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "191",
+    "icd_code": null,
+    "name": "Glutathione peroxidase deficiency",
+    "icd_name": null
+  },
+  {
+    "id": "192",
+    "icd_code": "D55.1",
+    "name": "Glutathione synthetase deficiency",
+    "icd_name": "Anaemia due to other disorders of glutathione metabolism"
+  },
+  {
+    "id": "193",
+    "icd_code": "D55.1",
+    "name": "Glutathione synthetase deficiency of erythrocytes, hemolytic anemia due to",
+    "icd_name": "Anaemia due to other disorders of glutathione metabolism"
+  },
+  {
+    "id": "194",
+    "icd_code": "H90.3",
+    "name": "Deafness, nonsyndromic sensorineural, mitochondrial",
+    "icd_name": "Sensorineural hearing loss, bilateral"
+  },
+  {
+    "id": "195",
+    "icd_code": "E88.8",
+    "name": "Mitochondrial complex iv deficiency",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "196",
+    "icd_code": "R82.1",
+    "name": "Myoglobinuria, recurrent",
+    "icd_name": "Myoglobinuria"
+  },
+  {
+    "id": "197",
+    "icd_code": "E75.2",
+    "name": "Leukodystrophy, hypomyelinating",
+    "icd_name": "Other sphingolipidosis"
+  },
+  {
+    "id": "198",
+    "icd_code": "G11.4",
+    "name": "Spastic paraplegia",
+    "icd_name": "Hereditary spastic paraplegia"
+  },
+  {
+    "id": "199",
+    "icd_code": "Q87.8",
+    "name": "Hartsfield syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "200",
+    "icd_code": "Q87.0",
+    "name": "Pfeiffer syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly affecting facial appearance"
+  },
+  {
+    "id": "201",
+    "icd_code": "Q87.1",
+    "name": "Osteoglophonic dysplasia",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "202",
+    "icd_code": "Q75.0",
+    "name": "Trigonocephaly, isolated",
+    "icd_name": "Craniosynostosis"
+  },
+  {
+    "id": "203",
+    "icd_code": "Q87.8",
+    "name": "Jackson-weiss syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "204",
+    "icd_code": "E23.0",
+    "name": "Hypogonadotropic hypogonadism with or without anosmia",
+    "icd_name": "Hypopituitarism"
+  },
+  {
+    "id": "205",
+    "icd_code": "E88.2",
+    "name": "Encephalocraniocutaneous lipomatosis",
+    "icd_name": "Lipomatosis, not elsewhere classified"
+  },
+  {
+    "id": "206",
+    "icd_code": "G24.1",
+    "name": "Dystonia",
+    "icd_name": "Idiopathic familial dystonia"
+  },
+  {
+    "id": "207",
+    "icd_code": null,
+    "name": "Mental retardation, x-linked syndromic",
+    "icd_name": null
+  },
+  {
+    "id": "208",
+    "icd_code": "E75.2",
+    "name": "Leukodystrophy, demyelinating, adult-onset, autosomal dominant",
+    "icd_name": "Other sphingolipidosis"
+  },
+  {
+    "id": "209",
+    "icd_code": "D44.8",
+    "name": "Paraganglioma and gastric stromal sarcoma",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Pluriglandular involvement"
+  },
+  {
+    "id": "210",
+    "icd_code": "C26.9",
+    "name": "Gastrointestinal stromal tumor",
+    "icd_name": "Malignant neoplasm: Ill-defined sites within the digestive system"
+  },
+  {
+    "id": "211",
+    "icd_code": "D44.8",
+    "name": "Carney triad",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Pluriglandular involvement"
+  },
+  {
+    "id": "212",
+    "icd_code": "C74.1",
+    "name": "Paragangliomas",
+    "icd_name": "Malignant neoplasm: Medulla of adrenal gland"
+  },
+  {
+    "id": "213",
+    "icd_code": "D80.0",
+    "name": "Agammaglobulinemia",
+    "icd_name": "Hereditary hypogammaglobulinaemia"
+  },
+  {
+    "id": "214",
+    "icd_code": "Q87.1",
+    "name": "Short syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "215",
+    "icd_code": "D81.8",
+    "name": "Immunodeficiency 36",
+    "icd_name": "Other combined immunodeficiencies"
+  },
+  {
+    "id": "216",
+    "icd_code": "G12.2",
+    "name": "Neuronopathy, distal hereditary motor, type va",
+    "icd_name": "Motor neuron disease"
+  },
+  {
+    "id": "217",
+    "icd_code": "G31.8",
+    "name": "Encephalopathy, progressive, with or without lipodystrophy",
+    "icd_name": "Other specified degenerative diseases of nervous system"
+  },
+  {
+    "id": "218",
+    "icd_code": "E88.1",
+    "name": "Lipodystrophy, congenital generalized",
+    "icd_name": "Lipodystrophy, not elsewhere classified"
+  },
+  {
+    "id": "219",
+    "icd_code": "Q18.8",
+    "name": "Branchiooculofacial syndrome",
+    "icd_name": "Other specified congenital malformations of face and neck"
+  },
+  {
+    "id": "220",
+    "icd_code": null,
+    "name": "Obsessive-compulsive disorder",
+    "icd_name": null
+  },
+  {
+    "id": "221",
+    "icd_code": null,
+    "name": "Bulimia nervosa, susceptibility to, 2",
+    "icd_name": null
+  },
+  {
+    "id": "222",
+    "icd_code": null,
+    "name": "Bulimia nervosa, susceptibility to, 1",
+    "icd_name": null
+  },
+  {
+    "id": "223",
+    "icd_code": null,
+    "name": "Histiocytoma, angiomatoid fibrous",
+    "icd_name": null
+  },
+  {
+    "id": "224",
+    "icd_code": null,
+    "name": "Premature chromatid separation trait",
+    "icd_name": null
+  },
+  {
+    "id": "225",
+    "icd_code": "Q99.8",
+    "name": "Mosaic variegated aneuploidy syndrome",
+    "icd_name": "Other specified chromosome abnormalities"
+  },
+  {
+    "id": "226",
+    "icd_code": "C49.9",
+    "name": "Myxoid liposarcoma",
+    "icd_name": "Malignant neoplasm: Connective and soft tissue, unspecified"
+  },
+  {
+    "id": "227",
+    "icd_code": "E85.0+",
+    "name": "Pigmentary disorder, reticulate, with systemic manifestations",
+    "icd_name": null
+  },
+  {
+    "id": "228",
+    "icd_code": "Q87.8",
+    "name": "N syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "229",
+    "icd_code": "G31.0",
+    "name": "Frontotemporal dementia",
+    "icd_name": "Circumscribed brain atrophy"
+  },
+  {
+    "id": "230",
+    "icd_code": "G31.0",
+    "name": "Pick disease of brain",
+    "icd_name": "Circumscribed brain atrophy"
+  },
+  {
+    "id": "231",
+    "icd_code": "G23.1",
+    "name": "Supranuclear palsy, progressive, 1",
+    "icd_name": "Progressive supranuclear ophthalmoplegia [Steele-Richardson-Olszewski]"
+  },
+  {
+    "id": "232",
+    "icd_code": "G23.1",
+    "name": "Parkinson-dementia syndrome",
+    "icd_name": "Progressive supranuclear ophthalmoplegia [Steele-Richardson-Olszewski]"
+  },
+  {
+    "id": "233",
+    "icd_code": null,
+    "name": "Accelerated tumor formation, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "234",
+    "icd_code": "Q36.0",
+    "name": "Orofacial cleft",
+    "icd_name": "Cleft lip, bilateral"
+  },
+  {
+    "id": "235",
+    "icd_code": "D47.4",
+    "name": "Myelofibrosis",
+    "icd_name": "Osteomyelofibrosis"
+  },
+  {
+    "id": "236",
+    "icd_code": "D47.3",
+    "name": "Thrombocythemia",
+    "icd_name": "Essential (haemorrhagic) thrombocythaemia"
+  },
+  {
+    "id": "237",
+    "icd_code": "D45",
+    "name": "Polycythemia vera",
+    "icd_name": "Polycythaemia vera"
+  },
+  {
+    "id": "238",
+    "icd_code": "E30",
+    "name": "Estrogen resistance",
+    "icd_name": "Disorders of puberty, not elsewhere classified"
+  },
+  {
+    "id": "239",
+    "icd_code": null,
+    "name": "Myocardial infarction, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "240",
+    "icd_code": "E66.8",
+    "name": "Leptin deficiency or dysfunction",
+    "icd_name": "Other obesity"
+  },
+  {
+    "id": "241",
+    "icd_code": "E66.8",
+    "name": "Leptin receptor deficiency",
+    "icd_name": "Other obesity"
+  },
+  {
+    "id": "242",
+    "icd_code": "D82.8",
+    "name": "Ectodermal dysplasia, anhidrotic, with t-cell immunodeficiency, autosomal dominant",
+    "icd_name": "Immunodeficiency associated with other specified major defects"
+  },
+  {
+    "id": "243",
+    "icd_code": null,
+    "name": "Smith-kingsmore syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "244",
+    "icd_code": "D23.3",
+    "name": "Pilomatrixoma",
+    "icd_name": "Benign neoplasm: Skin of other and unspecified parts of face"
+  },
+  {
+    "id": "245",
+    "icd_code": "F70",
+    "name": "Mental retardation, autosomal dominant",
+    "icd_name": "Mild mental retardation"
+  },
+  {
+    "id": "246",
+    "icd_code": null,
+    "name": "Acne inversa",
+    "icd_name": null
+  },
+  {
+    "id": "247",
+    "icd_code": "G30.0",
+    "name": "Alzheimer disease 4",
+    "icd_name": "Alzheimer disease with early onset"
+  },
+  {
+    "id": "248",
+    "icd_code": "G30.0",
+    "name": "Alzheimer disease 3",
+    "icd_name": "Alzheimer disease with early onset"
+  },
+  {
+    "id": "249",
+    "icd_code": "Q76.8",
+    "name": "Spondylocostal dysostosis",
+    "icd_name": "Other congenital malformations of bony thorax"
+  },
+  {
+    "id": "250",
+    "icd_code": "D43",
+    "name": "Melanoma-astrocytoma syndrome",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour of brain and central nervous system"
+  },
+  {
+    "id": "251",
+    "icd_code": "C43.9",
+    "name": "Melanoma-pancreatic cancer syndrome",
+    "icd_name": "Malignant neoplasm: Malignant melanoma of skin, unspecified"
+  },
+  {
+    "id": "252",
+    "icd_code": "Q73.8",
+    "name": "Brachydactyly, type b2",
+    "icd_name": "Other reduction defects of unspecified limb(s)"
+  },
+  {
+    "id": "253",
+    "icd_code": "Q74.8",
+    "name": "Tarsal-carpal coalition syndrome",
+    "icd_name": "Other specified congenital malformations of limb(s)"
+  },
+  {
+    "id": "254",
+    "icd_code": "Q87.8",
+    "name": "Stapes ankylosis with broad thumb and toes",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "255",
+    "icd_code": "Q78.8",
+    "name": "Multiple synostoses syndrome",
+    "icd_name": "Other specified osteochondrodysplasias"
+  },
+  {
+    "id": "256",
+    "icd_code": "Q70.9",
+    "name": "Proximal symphalangism",
+    "icd_name": "Syndactyly, unspecified"
+  },
+  {
+    "id": "257",
+    "icd_code": "Q82.8",
+    "name": "Cutis laxa, autosomal dominant 1",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "258",
+    "icd_code": null,
+    "name": "Cutaneous telangiectasia and cancer syndrome, familial",
+    "icd_name": null
+  },
+  {
+    "id": "259",
+    "icd_code": "Q87.1",
+    "name": "Seckel syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "260",
+    "icd_code": "E66.8",
+    "name": "Obesity",
+    "icd_name": "Other obesity"
+  },
+  {
+    "id": "261",
+    "icd_code": null,
+    "name": "Limb-mammary syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "262",
+    "icd_code": "Q82.4",
+    "name": "Ankyloblepharon-ectodermal defects-cleft lip/palate",
+    "icd_name": "Ectodermal dysplasia (anhidrotic)"
+  },
+  {
+    "id": "263",
+    "icd_code": "Q87.2",
+    "name": "Adult syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "264",
+    "icd_code": "Q82.4",
+    "name": "Ectrodactyly, ectodermal dysplasia, and cleft lip/palate syndrome 3",
+    "icd_name": "Ectodermal dysplasia (anhidrotic)"
+  },
+  {
+    "id": "265",
+    "icd_code": "Q71.6",
+    "name": "Split-hand/foot malformation",
+    "icd_name": "Lobster-claw hand"
+  },
+  {
+    "id": "266",
+    "icd_code": null,
+    "name": "Body mass index quantitative trait locus 4",
+    "icd_name": null
+  },
+  {
+    "id": "267",
+    "icd_code": "D55.1",
+    "name": "Gamma-glutamylcysteine synthetase deficiency, hemolytic anemia due to",
+    "icd_name": "Anaemia due to other disorders of glutathione metabolism"
+  },
+  {
+    "id": "268",
+    "icd_code": "L72.8",
+    "name": "Muir-torre syndrome",
+    "icd_name": "Other follicular cysts of skin and subcutaneous tissue"
+  },
+  {
+    "id": "269",
+    "icd_code": "D80.8",
+    "name": "Mismatch repair cancer syndrome",
+    "icd_name": "Other immunodeficiencies with predominantly antibody defects"
+  },
+  {
+    "id": "270",
+    "icd_code": "D48.9",
+    "name": "Colorectal cancer, hereditary nonpolyposis",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Neoplasm of uncertain or unknown behaviour, unspecified"
+  },
+  {
+    "id": "271",
+    "icd_code": "G11.1",
+    "name": "Spinocerebellar ataxia, autosomal recessive 16",
+    "icd_name": "Early-onset cerebellar ataxia"
+  },
+  {
+    "id": "272",
+    "icd_code": "E74.4",
+    "name": "Phosphoenolpyruvate carboxykinase deficiency, cytosolic",
+    "icd_name": "Disorders of pyruvate metabolism and gluconeogenesis"
+  },
+  {
+    "id": "273",
+    "icd_code": "Q87.8",
+    "name": "Takenouchi-kosaki syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "274",
+    "icd_code": "G51.4",
+    "name": "Dyskinesia, familial, with facial myokymia",
+    "icd_name": "Facial myokymia"
+  },
+  {
+    "id": "275",
+    "icd_code": "Q77.8",
+    "name": "Spondylometaphyseal dysplasia, sedaghatian type",
+    "icd_name": "Other osteochondrodysplasia with defects of growth of tubular bones and spine"
+  },
+  {
+    "id": "276",
+    "icd_code": "E83.3",
+    "name": "Hypophosphatemic rickets",
+    "icd_name": "Disorders of phosphorus metabolism and phosphatases"
+  },
+  {
+    "id": "277",
+    "icd_code": "H35.5",
+    "name": "Doyne honeycomb retinal dystrophy",
+    "icd_name": "Hereditary retinal dystrophy"
+  },
+  {
+    "id": "278",
+    "icd_code": "Q82.1",
+    "name": "Xeroderma pigmentosum, complementation group f",
+    "icd_name": "Xeroderma pigmentosum"
+  },
+  {
+    "id": "279",
+    "icd_code": null,
+    "name": "Xfe progeroid syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "280",
+    "icd_code": "E78.4",
+    "name": "Hyperalphalipoproteinemia 1",
+    "icd_name": "Other hyperlipidaemia"
+  },
+  {
+    "id": "281",
+    "icd_code": null,
+    "name": "Carotid intimal medial thickness 1",
+    "icd_name": null
+  },
+  {
+    "id": "282",
+    "icd_code": null,
+    "name": "Hypertension, essential",
+    "icd_name": null
+  },
+  {
+    "id": "283",
+    "icd_code": "Q63.8",
+    "name": "Renal tubular dysgenesis",
+    "icd_name": "Other specified congenital malformations of kidney"
+  },
+  {
+    "id": "284",
+    "icd_code": "E34.8",
+    "name": "Wolfram syndrome 2",
+    "icd_name": "Other specified endocrine disorders"
+  },
+  {
+    "id": "285",
+    "icd_code": "H90.3",
+    "name": "Deafness, autosomal recessive",
+    "icd_name": "Sensorineural hearing loss, bilateral"
+  },
+  {
+    "id": "286",
+    "icd_code": "Q87.8",
+    "name": "Cutis laxa, autosomal recessive, type iiib",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "287",
+    "icd_code": "Q82.8",
+    "name": "Cutis laxa, autosomal recessive, type iib",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "288",
+    "icd_code": "D47.5",
+    "name": "Hypereosinophilic syndrome, idiopathic",
+    "icd_name": "Chronic eosinophilic leukaemia [hypereosinophilic syndrome]"
+  },
+  {
+    "id": "289",
+    "icd_code": "Q87.3",
+    "name": "Megalencephaly-capillary malformation-polymicrogyria syndrome",
+    "icd_name": "Congenital malformation syndromes involving early overgrowth"
+  },
+  {
+    "id": "290",
+    "icd_code": null,
+    "name": "Keratosis, seborrheic",
+    "icd_name": null
+  },
+  {
+    "id": "291",
+    "icd_code": "Q87.3",
+    "name": "Congenital lipomatous overgrowth, vascular malformations, and epidermal nevi",
+    "icd_name": "Congenital malformation syndromes involving early overgrowth"
+  },
+  {
+    "id": "292",
+    "icd_code": "D84.1",
+    "name": "C1q deficiency",
+    "icd_name": "Defects in the complement system"
+  },
+  {
+    "id": "293",
+    "icd_code": "P78.3",
+    "name": "Diarrhea, congenital",
+    "icd_name": "Noninfective neonatal diarrhoea"
+  },
+  {
+    "id": "294",
+    "icd_code": "D81.2",
+    "name": "Immunodeficiency 15",
+    "icd_name": "Severe combined immunodeficiency [SCID] with low or normal B-cell numbers"
+  },
+  {
+    "id": "295",
+    "icd_code": null,
+    "name": "Paget disease of bone",
+    "icd_name": null
+  },
+  {
+    "id": "296",
+    "icd_code": "E75.4",
+    "name": "Ceroid lipofuscinoses",
+    "icd_name": "Neuronal ceroid lipofuscinosis"
+  },
+  {
+    "id": "297",
+    "icd_code": "G31.0",
+    "name": "Frontotemporal lobar degeneration with tdp43 inclusions, grn-related",
+    "icd_name": "Circumscribed brain atrophy"
+  },
+  {
+    "id": "298",
+    "icd_code": "D68.8",
+    "name": "Plasminogen activator inhibitor-1 deficiency",
+    "icd_name": "Other specified coagulation defects"
+  },
+  {
+    "id": "299",
+    "icd_code": null,
+    "name": "Ruijs-aalfs syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "300",
+    "icd_code": "R77.0",
+    "name": "Analbuminemia",
+    "icd_name": "Abnormality of albumin"
+  },
+  {
+    "id": "301",
+    "icd_code": "Q79.6",
+    "name": "Ehlers-danlos syndrome, type vii, autosomal dominant",
+    "icd_name": "Ehlers-Danlos syndrome"
+  },
+  {
+    "id": "302",
+    "icd_code": null,
+    "name": "Hyperthyroxinemia, familial dysalbuminemic",
+    "icd_name": null
+  },
+  {
+    "id": "303",
+    "icd_code": "P70.2",
+    "name": "Diabetes mellitus, transient neonatal, 1",
+    "icd_name": "Neonatal diabetes mellitus"
+  },
+  {
+    "id": "304",
+    "icd_code": "Q68.1",
+    "name": "Digital clubbing, isolated congenital",
+    "icd_name": "Congenital deformity of hand"
+  },
+  {
+    "id": "305",
+    "icd_code": "M89.4",
+    "name": "Hypertropic osteoarthropathy, primary",
+    "icd_name": "Other hypertrophic osteoarthropathy"
+  },
+  {
+    "id": "306",
+    "icd_code": "A15",
+    "name": "Mycobacterium tuberculosis, susceptibility to",
+    "icd_name": "Respiratory tuberculosis, bacteriologically and histologically confirmed"
+  },
+  {
+    "id": "307",
+    "icd_code": "Q85.1",
+    "name": "Tuberous sclerosis",
+    "icd_name": "Tuberous sclerosis"
+  },
+  {
+    "id": "308",
+    "icd_code": null,
+    "name": "Human immunodeficiency virus type 1, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "309",
+    "icd_code": null,
+    "name": "Hepatitis c virus, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "310",
+    "icd_code": "C44.3",
+    "name": "Multiple self-healing squamous epithelioma, susceptibility to",
+    "icd_name": "Malignant neoplasm: Skin of other and unspecified parts of face"
+  },
+  {
+    "id": "311",
+    "icd_code": "Q87.4",
+    "name": "Loeys-dietz syndrome",
+    "icd_name": "Marfan syndrome"
+  },
+  {
+    "id": "312",
+    "icd_code": "I71.0",
+    "name": "Aortic aneurysm, familial thoracic",
+    "icd_name": "Dissection of aorta [any part]"
+  },
+  {
+    "id": "313",
+    "icd_code": "Q77.7",
+    "name": "Spondyloepimetaphyseal dysplasia, strudwick type",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "314",
+    "icd_code": "Q77.7",
+    "name": "Spondyloepiphyseal dysplasia congenita",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "315",
+    "icd_code": "Q77.7",
+    "name": "Otospondylomegaepiphyseal dysplasia",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "316",
+    "icd_code": "M91.1",
+    "name": "Legg-calve-perthes disease",
+    "icd_name": "Juvenile osteochondrosis of head of femur [Legg-Calvé-Perthes]"
+  },
+  {
+    "id": "317",
+    "icd_code": "M87.8",
+    "name": "Avascular necrosis of femoral head, primary",
+    "icd_name": "Other osteonecrosis"
+  },
+  {
+    "id": "318",
+    "icd_code": "Q77.7",
+    "name": "Osteoarthritis with mild chondrodysplasia",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "319",
+    "icd_code": "Q77.7",
+    "name": "Kniest dysplasia",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "320",
+    "icd_code": "Q77.3",
+    "name": "Epiphyseal dysplasia, multiple, with myopia and conductive deafness",
+    "icd_name": "Chondrodysplasia punctata"
+  },
+  {
+    "id": "321",
+    "icd_code": "Q77.7",
+    "name": "Czech dysplasia",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "322",
+    "icd_code": "Q87.0",
+    "name": "Stickler syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly affecting facial appearance"
+  },
+  {
+    "id": "323",
+    "icd_code": "Q77.0",
+    "name": "Achondrogenesis",
+    "icd_name": "Achondrogenesis"
+  },
+  {
+    "id": "324",
+    "icd_code": "Q77.8",
+    "name": "Platyspondylic lethal skeletal dysplasia, torrance type",
+    "icd_name": "Other osteochondrodysplasia with defects of growth of tubular bones and spine"
+  },
+  {
+    "id": "325",
+    "icd_code": "Q77.7",
+    "name": "Spondyloperipheral dysplasia",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "326",
+    "icd_code": "Q77.7",
+    "name": "Spondyloepiphyseal dysplasia, stanescu type",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "327",
+    "icd_code": null,
+    "name": "Adiponectin, serum level of, quantitative trait locus 1",
+    "icd_name": null
+  },
+  {
+    "id": "328",
+    "icd_code": "E85.0",
+    "name": "Muckle-wells syndrome",
+    "icd_name": "Non-neuropathic heredofamilial amyloidosis"
+  },
+  {
+    "id": "329",
+    "icd_code": "E85.0",
+    "name": "Cinca syndrome",
+    "icd_name": "Non-neuropathic heredofamilial amyloidosis"
+  },
+  {
+    "id": "334",
+    "icd_code": "G40.4",
+    "name": "Early infantile epileptic encephalopathy 62(DEE62)",
+    "icd_name": "Other generalized epilepsy and epileptic syndromes"
+  },
+  {
+    "id": "335",
+    "icd_code": "I45.8",
+    "name": "Long qt syndrome",
+    "icd_name": "Other specified conduction disorders"
+  },
+  {
+    "id": "336",
+    "icd_code": null,
+    "name": "Cardiac arrhythmia",
+    "icd_name": null
+  },
+  {
+    "id": "337",
+    "icd_code": "Q28.3",
+    "name": "Cerebral cavernous malformations 2",
+    "icd_name": "Other malformations of cerebral vessels"
+  },
+  {
+    "id": "338",
+    "icd_code": "G71.3",
+    "name": "Cardioencephalomyopathy, fatal infantile, due to cytochrome c oxidase deficiency 4",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "339",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial complex iii deficiency, nuclear type 6",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "340",
+    "icd_code": "G71.0",
+    "name": "Muscular dystrophy, limb-girdle, autosomal recessive",
+    "icd_name": "Muscular dystrophy"
+  },
+  {
+    "id": "341",
+    "icd_code": "G71.0",
+    "name": "Muscular dystrophy-dystroglycanopathy, type a",
+    "icd_name": "Muscular dystrophy"
+  },
+  {
+    "id": "342",
+    "icd_code": "Q87.8",
+    "name": "Birk-barel mental retardation dysmorphism syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "343",
+    "icd_code": "G40.4",
+    "name": "Polyhydramnios, megalencephaly, and symptomatic epilepsy",
+    "icd_name": "Other generalized epilepsy and epileptic syndromes"
+  },
+  {
+    "id": "344",
+    "icd_code": "E88.8",
+    "name": "Hypercholanemia, familial",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "345",
+    "icd_code": "K76.8",
+    "name": "Cholestasis, progressive familial intrahepatic, 4",
+    "icd_name": "Other specified diseases of liver"
+  },
+  {
+    "id": "346",
+    "icd_code": "H35.5",
+    "name": "Retinal dystrophy and obesity",
+    "icd_name": "Hereditary retinal dystrophy"
+  },
+  {
+    "id": "347",
+    "icd_code": "Q55.8",
+    "name": "Persistent mullerian duct syndrome, types i and ii",
+    "icd_name": "Other specified congenital malformations of male genital organs"
+  },
+  {
+    "id": "348",
+    "icd_code": "Q82.8",
+    "name": "Skin creases, congenital symmetric circumferential",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "349",
+    "icd_code": "E70.3",
+    "name": "Piebald trait",
+    "icd_name": "Albinism"
+  },
+  {
+    "id": "350",
+    "icd_code": "E70.3",
+    "name": "Waardenburg syndrome",
+    "icd_name": "Albinism"
+  },
+  {
+    "id": "351",
+    "icd_code": "M89.8",
+    "name": "Caffey disease",
+    "icd_name": "Other specified disorders of bone"
+  },
+  {
+    "id": "352",
+    "icd_code": null,
+    "name": "Osteoporosis",
+    "icd_name": null
+  },
+  {
+    "id": "353",
+    "icd_code": "Q79.6",
+    "name": "Ehlers-danlos syndrome, classic type",
+    "icd_name": "Ehlers-Danlos syndrome"
+  },
+  {
+    "id": "354",
+    "icd_code": "Q78.0",
+    "name": "Osteogenesis imperfecta",
+    "icd_name": "Osteogenesis imperfecta"
+  },
+  {
+    "id": "355",
+    "icd_code": "Q79.6",
+    "name": "Ehlers-danlos syndrome, autosomal recessive, cardiac valvular form",
+    "icd_name": "Ehlers-Danlos syndrome"
+  },
+  {
+    "id": "356",
+    "icd_code": "Q79.6",
+    "name": "Ehlers-danlos syndrome, hypermobility type",
+    "icd_name": "Ehlers-Danlos syndrome"
+  },
+  {
+    "id": "357",
+    "icd_code": "Q79.6",
+    "name": "Ehlers-danlos syndrome, type iv, autosomal dominant",
+    "icd_name": "Ehlers-Danlos syndrome"
+  },
+  {
+    "id": "358",
+    "icd_code": "Q87.4",
+    "name": "Marfan syndrome",
+    "icd_name": "Marfan syndrome"
+  },
+  {
+    "id": "359",
+    "icd_code": "I67.8",
+    "name": "Brain small vessel disease with or without ocular anomalies",
+    "icd_name": "Other specified cerebrovascular diseases"
+  },
+  {
+    "id": "360",
+    "icd_code": "Q04.6",
+    "name": "Porencephaly",
+    "icd_name": "Congenital cerebral cysts"
+  },
+  {
+    "id": "361",
+    "icd_code": null,
+    "name": "Hemorrhage, intracerebral, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "362",
+    "icd_code": "I99",
+    "name": "Angiopathy, hereditary, with nephropathy, aneurysms, and muscle cramps",
+    "icd_name": "Other and unspecified disorders of circulatory system"
+  },
+  {
+    "id": "363",
+    "icd_code": "Q14.1",
+    "name": "Retinal arteries, tortuosity of",
+    "icd_name": "Congenital malformation of retina"
+  },
+  {
+    "id": "364",
+    "icd_code": "Q04.6",
+    "name": "Schizencephaly",
+    "icd_name": "Congenital cerebral cysts"
+  },
+  {
+    "id": "365",
+    "icd_code": null,
+    "name": "Hematuria, benign familial",
+    "icd_name": null
+  },
+  {
+    "id": "366",
+    "icd_code": "Q87.8",
+    "name": "Alport syndrome, autosomal recessive",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "367",
+    "icd_code": "Q87.8",
+    "name": "Alport syndrome, autosomal dominant",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "368",
+    "icd_code": "Q87.8",
+    "name": "Alport syndrome, x-linked",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "369",
+    "icd_code": "Q87.2",
+    "name": "Temtamy preaxial brachydactyly syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "370",
+    "icd_code": "E74.4",
+    "name": "Pyruvate dehydrogenase complex deficiency",
+    "icd_name": "Disorders of pyruvate metabolism and gluconeogenesis"
+  },
+  {
+    "id": "371",
+    "icd_code": "E80.0",
+    "name": "Porphyria, congenital erythropoietic",
+    "icd_name": "Hereditary erythropoietic porphyria"
+  },
+  {
+    "id": "372",
+    "icd_code": "Q87.1",
+    "name": "Cornelia de lange syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "373",
+    "icd_code": "Q87.2",
+    "name": "Microphthalmia with limb anomalies",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "374",
+    "icd_code": "G31.8",
+    "name": "Neurodegeneration due to cerebral folate transport deficiency",
+    "icd_name": "Other specified degenerative diseases of nervous system"
+  },
+  {
+    "id": "375",
+    "icd_code": "D56.0",
+    "name": "Hemoglobin h disease",
+    "icd_name": "Alpha thalassaemia"
+  },
+  {
+    "id": "376",
+    "icd_code": "D56.0",
+    "name": "Alpha-thalassemia",
+    "icd_name": "Alpha thalassaemia"
+  },
+  {
+    "id": "377",
+    "icd_code": null,
+    "name": "Heinz body anemias",
+    "icd_name": null
+  },
+  {
+    "id": "378",
+    "icd_code": "D56.1",
+    "name": "Beta-thalassemia, dominant inclusion body type",
+    "icd_name": "Beta thalassaemia"
+  },
+  {
+    "id": "379",
+    "icd_code": "D57.0",
+    "name": "Sickle cell anemia",
+    "icd_name": "Sickle-cell anaemia with crisis"
+  },
+  {
+    "id": "380",
+    "icd_code": "D56.4",
+    "name": "Fetal hemoglobin quantitative trait locus 1",
+    "icd_name": "Hereditary persistence of fetal haemoglobin [HPFH]"
+  },
+  {
+    "id": "381",
+    "icd_code": "D56.1",
+    "name": "Beta-thalassemia",
+    "icd_name": "Beta thalassaemia"
+  },
+  {
+    "id": "382",
+    "icd_code": "Q05.0",
+    "name": "Neural tube defects, folate-sensitive",
+    "icd_name": "Cervical spina bifida with hydrocephalus"
+  },
+  {
+    "id": "383",
+    "icd_code": "E72.1",
+    "name": "Homocystinuria due to deficiency of n(5,10)-methylenetetrahydrofolate reductase activity",
+    "icd_name": "Disorders of sulfur-bearing amino-acid metabolism"
+  },
+  {
+    "id": "384",
+    "icd_code": null,
+    "name": "Thrombophilia",
+    "icd_name": null
+  },
+  {
+    "id": "385",
+    "icd_code": "E72.1",
+    "name": "Homocystinuria-megaloblastic anemia, cblg complementation type",
+    "icd_name": "Disorders of sulfur-bearing amino-acid metabolism"
+  },
+  {
+    "id": "386",
+    "icd_code": "E72.1",
+    "name": "Homocystinuria-megaloblastic anemia, cble complementation type",
+    "icd_name": "Disorders of sulfur-bearing amino-acid metabolism"
+  },
+  {
+    "id": "387",
+    "icd_code": null,
+    "name": "Hypercholesterolemia, autosomal dominant, 3",
+    "icd_name": null
+  },
+  {
+    "id": "388",
+    "icd_code": "Q51.8",
+    "name": "Mullerian aplasia and hyperandrogenism",
+    "icd_name": "Other congenital malformations of uterus and cervix"
+  },
+  {
+    "id": "389",
+    "icd_code": "Q87.8",
+    "name": "46,xx sex reversal with dysgenesis of kidneys, adrenals, and lungs",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "390",
+    "icd_code": "D84.8",
+    "name": "Immunodeficiency 34",
+    "icd_name": "Other specified immunodeficiencies"
+  },
+  {
+    "id": "391",
+    "icd_code": "D71",
+    "name": "Granulomatous disease, chronic",
+    "icd_name": "Functional disorders of polymorphonuclear neutrophils"
+  },
+  {
+    "id": "392",
+    "icd_code": "D74.0",
+    "name": "Methemoglobinemia due to deficiency of methemoglobin reductase",
+    "icd_name": "Congenital methaemoglobinaemia"
+  },
+  {
+    "id": "393",
+    "icd_code": "H35.5",
+    "name": "Retinitis pigmentosa",
+    "icd_name": "Hereditary retinal dystrophy"
+  },
+  {
+    "id": "394",
+    "icd_code": "D52.8",
+    "name": "Megaloblastic anemia due to dihydrofolate reductase deficiency",
+    "icd_name": "Other folate deficiency anaemias"
+  },
+  {
+    "id": "395",
+    "icd_code": null,
+    "name": "Stroke, ischemic",
+    "icd_name": null
+  },
+  {
+    "id": "396",
+    "icd_code": "O14.0",
+    "name": "Preeclampsia/eclampsia",
+    "icd_name": "Mild to moderate pre-eclampsia"
+  },
+  {
+    "id": "397",
+    "icd_code": "Q82.8",
+    "name": "Cutis laxa, autosomal recessive, type ia",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "398",
+    "icd_code": "Q82.8",
+    "name": "Cutis laxa, autosomal recessive, type ib",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "399",
+    "icd_code": "Q70.0",
+    "name": "Synpolydactyly 2",
+    "icd_name": "Fused fingers"
+  },
+  {
+    "id": "400",
+    "icd_code": "Q82.8",
+    "name": "Cutis laxa, autosomal dominant 2",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "401",
+    "icd_code": "Q77.8",
+    "name": "Acromicric dysplasia",
+    "icd_name": "Other osteochondrodysplasia with defects of growth of tubular bones and spine"
+  },
+  {
+    "id": "402",
+    "icd_code": "Q87.1",
+    "name": "Geleophysic dysplasia",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "403",
+    "icd_code": "Q87.0",
+    "name": "Weill-marchesani syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly affecting facial appearance"
+  },
+  {
+    "id": "404",
+    "icd_code": "L98.8",
+    "name": "Stiff skin syndrome",
+    "icd_name": "Other specified disorders of skin and subcutaneous tissue"
+  },
+  {
+    "id": "405",
+    "icd_code": null,
+    "name": "Mass syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "406",
+    "icd_code": "E88.1",
+    "name": "Marfan lipodystrophy syndrome",
+    "icd_name": "Lipodystrophy, not elsewhere classified"
+  },
+  {
+    "id": "407",
+    "icd_code": "Q12.1",
+    "name": "Ectopia lentis 1, isolated, autosomal dominant",
+    "icd_name": "Congenital displaced lens"
+  },
+  {
+    "id": "408",
+    "icd_code": null,
+    "name": "Macular degeneration, early-onset",
+    "icd_name": null
+  },
+  {
+    "id": "409",
+    "icd_code": "Q68.8",
+    "name": "Arthrogryposis, distal, type 9",
+    "icd_name": "Other specified congenital musculoskeletal deformities"
+  },
+  {
+    "id": "410",
+    "icd_code": null,
+    "name": "Pulmonary disease, chronic obstructive",
+    "icd_name": null
+  },
+  {
+    "id": "411",
+    "icd_code": null,
+    "name": "Preterm premature rupture of the membranes",
+    "icd_name": null
+  },
+  {
+    "id": "412",
+    "icd_code": "Q81.2",
+    "name": "Epidermolysis bullosa dystrophica, autosomal recessive",
+    "icd_name": "Epidermolysis bullosa dystrophica"
+  },
+  {
+    "id": "413",
+    "icd_code": null,
+    "name": "Coronary heart disease, susceptibility to, 6",
+    "icd_name": null
+  },
+  {
+    "id": "414",
+    "icd_code": "M81.5",
+    "name": "Bone mineral density quantitative trait locus 16",
+    "icd_name": "Idiopathic osteoporosis"
+  },
+  {
+    "id": "415",
+    "icd_code": "K00.0",
+    "name": "Tooth agenesis, selective",
+    "icd_name": "Anodontia"
+  },
+  {
+    "id": "416",
+    "icd_code": "Q82.4",
+    "name": "Odontoonychodermal dysplasia",
+    "icd_name": "Ectodermal dysplasia (anhidrotic)"
+  },
+  {
+    "id": "417",
+    "icd_code": "Q82.8",
+    "name": "Schopf-schulz-passarge syndrome",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "418",
+    "icd_code": "Q87.8",
+    "name": "Tetraamelia syndrome, autosomal recessive",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "419",
+    "icd_code": "Q87.1",
+    "name": "Robinow syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "420",
+    "icd_code": "Q74.8",
+    "name": "Fibular aplasia or hypoplasia, femoral bowing and poly-, syn-, and oligodactyly",
+    "icd_name": "Other specified congenital malformations of limb(s)"
+  },
+  {
+    "id": "421",
+    "icd_code": "Q87.2",
+    "name": "Ulna and fibula, absence of, with severe limb deficiency",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "422",
+    "icd_code": "D48.1",
+    "name": "Desmoid disease, hereditary",
+    "icd_name": "Neoplasm of uncertain or unknown behaviour: Connective and other soft tissue"
+  },
+  {
+    "id": "423",
+    "icd_code": "D12.6",
+    "name": "Famailial adenomatous polyposis",
+    "icd_name": "Benign neoplasm: Colon, unspecified"
+  },
+  {
+    "id": "424",
+    "icd_code": "Q85.8",
+    "name": "Von hippel-lindau syndrome",
+    "icd_name": "Other phakomatoses, not elsewhere classified"
+  },
+  {
+    "id": "425",
+    "icd_code": "C90.0",
+    "name": "Myeloma, multiple",
+    "icd_name": "Multiple myeloma"
+  },
+  {
+    "id": "426",
+    "icd_code": "Q04.8",
+    "name": "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome",
+    "icd_name": "Other specified congenital malformations of brain"
+  },
+  {
+    "id": "427",
+    "icd_code": null,
+    "name": "Osteoarthritis susceptibility 1",
+    "icd_name": null
+  },
+  {
+    "id": "428",
+    "icd_code": "Q82.8",
+    "name": "Focal dermal hypoplasia",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "429",
+    "icd_code": "Q78.5",
+    "name": "Metaphyseal dysplasia, spahr type",
+    "icd_name": "Metaphyseal dysplasia"
+  },
+  {
+    "id": "430",
+    "icd_code": "Q78.5",
+    "name": "Spondyloepimetaphyseal dysplasia, missouri type",
+    "icd_name": "Metaphyseal dysplasia"
+  },
+  {
+    "id": "431",
+    "icd_code": "M89.5",
+    "name": "Winchester syndrome",
+    "icd_name": "Osteolysis"
+  },
+  {
+    "id": "432",
+    "icd_code": "M89.5",
+    "name": "Multicentric osteolysis, nodulosis, and arthropathy",
+    "icd_name": "Osteolysis"
+  },
+  {
+    "id": "433",
+    "icd_code": "Q78.5",
+    "name": "Metaphyseal anadysplasia 2",
+    "icd_name": "Metaphyseal dysplasia"
+  },
+  {
+    "id": "434",
+    "icd_code": "Q87.5",
+    "name": "Cranioectodermal dysplasia",
+    "icd_name": "Other congenital malformation syndromes with other skeletal changes"
+  },
+  {
+    "id": "435",
+    "icd_code": "Q87.8",
+    "name": "Mckusick-kaufman syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "436",
+    "icd_code": "Q87.8",
+    "name": "Bardet-biedl syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "437",
+    "icd_code": "Q87.8",
+    "name": "Mental retardation and distinctive facial features with or without cardiac defects",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "438",
+    "icd_code": "Q20.3",
+    "name": "Transposition of the great arteries, dextro-looped",
+    "icd_name": "Discordant ventriculoarterial connection"
+  },
+  {
+    "id": "439",
+    "icd_code": "Q34.8",
+    "name": "Primary ciliary dyskinesia",
+    "icd_name": "Other specified congenital malformations of respiratory system"
+  },
+  {
+    "id": "440",
+    "icd_code": null,
+    "name": "Wolff-parkinson-white syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "441",
+    "icd_code": null,
+    "name": "Cardiomyopathy, familial hypertrophic",
+    "icd_name": null
+  },
+  {
+    "id": "442",
+    "icd_code": "E74.0+",
+    "name": "Glycogen storage disease of heart, lethal congenital",
+    "icd_name": null
+  },
+  {
+    "id": "443",
+    "icd_code": null,
+    "name": "Alzheimer disease 9, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "444",
+    "icd_code": null,
+    "name": "Nystagmus, congenital",
+    "icd_name": null
+  },
+  {
+    "id": "445",
+    "icd_code": "E70.3",
+    "name": "Albinism, ocular, type i",
+    "icd_name": "Albinism"
+  },
+  {
+    "id": "446",
+    "icd_code": "Q11.2",
+    "name": "Linear skin defects with multiple congenital anomalies",
+    "icd_name": "Microphthalmos"
+  },
+  {
+    "id": "447",
+    "icd_code": "Q11.2",
+    "name": "Microphthalmia, syndromic",
+    "icd_name": "Microphthalmos"
+  },
+  {
+    "id": "448",
+    "icd_code": "E85.0",
+    "name": "Autoinflammation with infantile enterocolitis",
+    "icd_name": "Non-neuropathic heredofamilial amyloidosis"
+  },
+  {
+    "id": "449",
+    "icd_code": "Q87.1",
+    "name": "Campomelic dysplasia",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "450",
+    "icd_code": "Q99.1",
+    "name": "46,xx sex reversal 2",
+    "icd_name": "46,XX true hermaphrodite"
+  },
+  {
+    "id": "451",
+    "icd_code": "G11.8",
+    "name": "Cerebellar ataxia, mental retardation, and dysequilibrium",
+    "icd_name": "Other hereditary ataxias"
+  },
+  {
+    "id": "452",
+    "icd_code": "G11.0",
+    "name": "Cerebellar ataxia, nonprogressive, with mental retardation",
+    "icd_name": "Congenital nonprogressive ataxia"
+  },
+  {
+    "id": "453",
+    "icd_code": "G60.0",
+    "name": "Neuropathy, hereditary motor and sensory, type vib",
+    "icd_name": "Hereditary motor and sensory neuropathy"
+  },
+  {
+    "id": "454",
+    "icd_code": null,
+    "name": "Ventriculomegaly with cystic kidney disease",
+    "icd_name": null
+  },
+  {
+    "id": "455",
+    "icd_code": "N04.1",
+    "name": "Focal segmental glomerulosclerosis",
+    "icd_name": "Nephrotic syndrome : focal and segmental glomerular lesions"
+  },
+  {
+    "id": "456",
+    "icd_code": null,
+    "name": "Epilepsy, idiopathic generalized, susceptibility to, 14",
+    "icd_name": null
+  },
+  {
+    "id": "457",
+    "icd_code": "G40.3",
+    "name": "Epileptic encephalopathy, early infantile",
+    "icd_name": "Generalized idiopathic epilepsy and epileptic syndromes"
+  },
+  {
+    "id": "458",
+    "icd_code": "F70",
+    "name": "Mental retardation, autosomal recessive",
+    "icd_name": "Mild mental retardation"
+  },
+  {
+    "id": "459",
+    "icd_code": "F72.8",
+    "name": "Mental retardation, anterior maxillary protrusion, and strabismus",
+    "icd_name": "Severe mental retardation : other impairments of behaviour"
+  },
+  {
+    "id": "460",
+    "icd_code": "G12.2",
+    "name": "Spinal muscular atrophy, distal, autosomal recessive, 5",
+    "icd_name": "Motor neuron disease"
+  },
+  {
+    "id": "461",
+    "icd_code": "E72.1",
+    "name": "Sulfocysteinuria",
+    "icd_name": "Disorders of sulfur-bearing amino-acid metabolism"
+  },
+  {
+    "id": "462",
+    "icd_code": null,
+    "name": "Skeletal defects, genital hypoplasia, and mental retardation",
+    "icd_name": null
+  },
+  {
+    "id": "463",
+    "icd_code": "E71.1",
+    "name": "3-methylglutaconic aciduria",
+    "icd_name": "Other disorders of branched-chain amino-acid metabolism"
+  },
+  {
+    "id": "464",
+    "icd_code": "E77.0",
+    "name": "Mucolipidosis iii alpha/beta",
+    "icd_name": "Defects in post-translational modification of lysosomal enzymes"
+  },
+  {
+    "id": "465",
+    "icd_code": "E77.0",
+    "name": "Mucolipidosis ii alpha/beta",
+    "icd_name": "Defects in post-translational modification of lysosomal enzymes"
+  },
+  {
+    "id": "466",
+    "icd_code": "E76.0",
+    "name": "Mucopolysaccharidoses",
+    "icd_name": "Mucopolysaccharidosis, type I"
+  },
+  {
+    "id": "467",
+    "icd_code": "N04.8",
+    "name": "Nephrotic syndrome",
+    "icd_name": "Nephrotic syndrome : other"
+  },
+  {
+    "id": "468",
+    "icd_code": "H47.2",
+    "name": "Optic atrophy",
+    "icd_name": "Optic atrophy"
+  },
+  {
+    "id": "469",
+    "icd_code": null,
+    "name": "Behr syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "470",
+    "icd_code": null,
+    "name": "Glaucoma, normal tension, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "471",
+    "icd_code": "H47.2",
+    "name": "Optic atrophy with or without deafness, ophthalmoplegia, myopathy, ataxia, and neuropathy",
+    "icd_name": "Optic atrophy"
+  },
+  {
+    "id": "472",
+    "icd_code": "E72.5",
+    "name": "Hyperprolinemia, type ii",
+    "icd_name": "Disorders of glycine metabolism"
+  },
+  {
+    "id": "473",
+    "icd_code": "E03.1",
+    "name": "Thyrotropin-releasing hormone deficiency",
+    "icd_name": "Congenital hypothyroidism without goitre"
+  },
+  {
+    "id": "474",
+    "icd_code": "Q87.8",
+    "name": "Lathosterolosis",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "475",
+    "icd_code": null,
+    "name": "Multicentric carpotarsal osteolysis syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "476",
+    "icd_code": null,
+    "name": "Alopecia, neurologic defects, and endocrinopathy syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "477",
+    "icd_code": "N46",
+    "name": "Spermatogenic failure",
+    "icd_name": "Male infertility"
+  },
+  {
+    "id": "478",
+    "icd_code": "E72.8",
+    "name": "Phosphoglycerate dehydrogenase deficiency",
+    "icd_name": "Other specified disorders of amino-acid metabolism"
+  },
+  {
+    "id": "479",
+    "icd_code": "Q87.8",
+    "name": "Neu-laxova syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "480",
+    "icd_code": "E70.3",
+    "name": "Griscelli syndrome",
+    "icd_name": "Albinism"
+  },
+  {
+    "id": "481",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial complex i deficiency",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "482",
+    "icd_code": "E72.1",
+    "name": "Molybdenum cofactor deficiency",
+    "icd_name": "Disorders of sulfur-bearing amino-acid metabolism"
+  },
+  {
+    "id": "483",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial complex iii deficiency, nuclear type 1",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "484",
+    "icd_code": "E88.8",
+    "name": "Bjornstad syndrome",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "485",
+    "icd_code": "E88.8",
+    "name": "Gracile syndrome",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "486",
+    "icd_code": "Q23.1",
+    "name": "Aortic valve disease",
+    "icd_name": "Congenital insufficiency of aortic valve"
+  },
+  {
+    "id": "487",
+    "icd_code": "Q18.8",
+    "name": "Facial clefting, oblique, 1",
+    "icd_name": "Other specified congenital malformations of face and neck"
+  },
+  {
+    "id": "488",
+    "icd_code": "Q87.8",
+    "name": "Opitz gbbb syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "489",
+    "icd_code": "I48.9",
+    "name": "Atrial fibrillation, familial",
+    "icd_name": "Atrial fibrillation and atrial flutter, unspecified"
+  },
+  {
+    "id": "490",
+    "icd_code": "I45.5",
+    "name": "Atrial standstill 1",
+    "icd_name": "Other specified heart block"
+  },
+  {
+    "id": "491",
+    "icd_code": null,
+    "name": "Spastic paraplegia and psychomotor retardation with or without seizures",
+    "icd_name": null
+  },
+  {
+    "id": "492",
+    "icd_code": "E72.8",
+    "name": "Phosphoserine phosphatase deficiency",
+    "icd_name": "Other specified disorders of amino-acid metabolism"
+  },
+  {
+    "id": "493",
+    "icd_code": "Q87.3",
+    "name": "Beckwith-wiedemann syndrome",
+    "icd_name": "Congenital malformation syndromes involving early overgrowth"
+  },
+  {
+    "id": "494",
+    "icd_code": "Q87.1",
+    "name": "Intrauterine growth retardation, metaphyseal dysplasia, adrenal hypoplasia congenita, and genital anomalies",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "495",
+    "icd_code": "Q77.8",
+    "name": "Pseudoachondroplasia",
+    "icd_name": "Other osteochondrodysplasia with defects of growth of tubular bones and spine"
+  },
+  {
+    "id": "496",
+    "icd_code": "Q77.3",
+    "name": "Epiphyseal dysplasia, multiple",
+    "icd_name": "Chondrodysplasia punctata"
+  },
+  {
+    "id": "497",
+    "icd_code": "Q82.8",
+    "name": "Palmoplantar keratoderma and woolly hair",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "498",
+    "icd_code": null,
+    "name": "Anhidrosis, isolated, with normal sweat glands",
+    "icd_name": null
+  },
+  {
+    "id": "499",
+    "icd_code": "E72.8",
+    "name": "Combined d-2- and l-2-hydroxyglutaric aciduria",
+    "icd_name": "Other specified disorders of amino-acid metabolism"
+  },
+  {
+    "id": "500",
+    "icd_code": "D84.1",
+    "name": "Complement component 6 deficiency",
+    "icd_name": "Defects in the complement system"
+  },
+  {
+    "id": "501",
+    "icd_code": "Q87.2",
+    "name": "Adams-oliver syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly involving limbs"
+  },
+  {
+    "id": "502",
+    "icd_code": "Q87.8",
+    "name": "Frank-ter haar syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "503",
+    "icd_code": "I71.4",
+    "name": "Aortic aneurysm, familial abdominal",
+    "icd_name": "Abdominal aortic aneurysm, without mention of rupture"
+  },
+  {
+    "id": "504",
+    "icd_code": "E70.1",
+    "name": "Hyperphenylalaninemia, bh4-deficient, a",
+    "icd_name": "Other hyperphenylalaninaemias"
+  },
+  {
+    "id": "505",
+    "icd_code": "E77.8",
+    "name": "Congenital disorders of glycosylation, type i",
+    "icd_name": "Other disorders of glycoprotein metabolism"
+  },
+  {
+    "id": "506",
+    "icd_code": null,
+    "name": "Neurologic, endocrine, and pancreatic disease, multisystem, infantile-onset",
+    "icd_name": null
+  },
+  {
+    "id": "507",
+    "icd_code": "Q82.8",
+    "name": "Benign chronic pemphigus",
+    "icd_name": "Other specified congenital malformations of skin"
+  },
+  {
+    "id": "508",
+    "icd_code": null,
+    "name": "Epilepsy, hearing loss, and mental retardation syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "509",
+    "icd_code": "F70",
+    "name": "Mental retardation, nonsyndromic, x-linked",
+    "icd_name": "Mild mental retardation"
+  },
+  {
+    "id": "510",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial complex v (atp synthase) deficiency, nuclear type 2",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "511",
+    "icd_code": "Q77.8",
+    "name": "Acromesomelic dysplasia, maroteaux type",
+    "icd_name": "Other osteochondrodysplasia with defects of growth of tubular bones and spine"
+  },
+  {
+    "id": "512",
+    "icd_code": "",
+    "name": "Short stature with nonspecific skeletal abnormalities",
+    "icd_name": ""
+  },
+  {
+    "id": "513",
+    "icd_code": "Q78",
+    "name": "Epiphyseal chondrodysplasia, miura type",
+    "icd_name": "Other osteochondrodysplasias"
+  },
+  {
+    "id": "514",
+    "icd_code": "Q82.1",
+    "name": "Xeroderma pigmentosum, complementation group c",
+    "icd_name": "Xeroderma pigmentosum"
+  },
+  {
+    "id": "515",
+    "icd_code": "G40.4",
+    "name": "Myoclonic-atonic epilepsy",
+    "icd_name": "Other generalized epilepsy and epileptic syndromes"
+  },
+  {
+    "id": "516",
+    "icd_code": "G60.0",
+    "name": "Neuropathy, hereditary, with liability to pressure palsies",
+    "icd_name": "Hereditary motor and sensory neuropathy"
+  },
+  {
+    "id": "517",
+    "icd_code": "G60.0",
+    "name": "Roussy-levy hereditary areflexic dystasia",
+    "icd_name": "Hereditary motor and sensory neuropathy"
+  },
+  {
+    "id": "518",
+    "icd_code": "G61.0",
+    "name": "Guillain-barre syndrome, familial",
+    "icd_name": "Guillain-Barré syndrome"
+  },
+  {
+    "id": "519",
+    "icd_code": null,
+    "name": "Autism, susceptiblity to",
+    "icd_name": null
+  },
+  {
+    "id": "520",
+    "icd_code": null,
+    "name": "Aspartate aminotransferase, serum level of, quantitative trait locus 1",
+    "icd_name": null
+  },
+  {
+    "id": "521",
+    "icd_code": null,
+    "name": "Thiopurines, poor metabolism of",
+    "icd_name": null
+  },
+  {
+    "id": "522",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "523",
+    "icd_code": "D84.1",
+    "name": "Angioedema, hereditary, type i",
+    "icd_name": "Defects in the complement system"
+  },
+  {
+    "id": "524",
+    "icd_code": "D84.1",
+    "name": "Complement component 4, partial deficiency of",
+    "icd_name": "Defects in the complement system"
+  },
+  {
+    "id": "525",
+    "icd_code": "Q13.8",
+    "name": "Coloboma, ocular, with or without hearing impairment, cleft lip/palate, and/or mental retardation",
+    "icd_name": "Other congenital malformations of anterior segment of eye"
+  },
+  {
+    "id": "526",
+    "icd_code": null,
+    "name": "Coloboma, ocular, autosomal dominant",
+    "icd_name": null
+  },
+  {
+    "id": "527",
+    "icd_code": "B37.2",
+    "name": "Familial candidiasis",
+    "icd_name": "Candidiasis of skin and nail"
+  },
+  {
+    "id": "528",
+    "icd_code": null,
+    "name": "Psoriasis",
+    "icd_name": null
+  },
+  {
+    "id": "529",
+    "icd_code": null,
+    "name": "Phosphohydroxylysinuria",
+    "icd_name": null
+  },
+  {
+    "id": "530",
+    "icd_code": "D84.1",
+    "name": "Complement component 3 deficiency, autosomal recessive",
+    "icd_name": "Defects in the complement system"
+  },
+  {
+    "id": "531",
+    "icd_code": "D58.8",
+    "name": "Hemolytic uremic syndrome",
+    "icd_name": "Other specified hereditary haemolytic anaemias"
+  },
+  {
+    "id": "532",
+    "icd_code": "G71.3",
+    "name": "Mitochondrial complex iii deficiency, nuclear type 3",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "533",
+    "icd_code": "Q87.8",
+    "name": "Bowen-conradi syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "534",
+    "icd_code": "G71.2",
+    "name": "Myopathy, congenital, with fiber-type disproportion",
+    "icd_name": "Congenital myopathies"
+  },
+  {
+    "id": "535",
+    "icd_code": "G71.2",
+    "name": "Minicore myopathy with external ophthalmoplegia",
+    "icd_name": "Congenital myopathies"
+  },
+  {
+    "id": "536",
+    "icd_code": "G71.2",
+    "name": "Central core disease of muscle",
+    "icd_name": "Congenital myopathies"
+  },
+  {
+    "id": "537",
+    "icd_code": "T88.3",
+    "name": "Malignant hyperthermia",
+    "icd_name": "Malignant hyperthermia due to anaesthesia"
+  },
+  {
+    "id": "538",
+    "icd_code": "G40.8",
+    "name": "Kohlschutter-tonz syndrome",
+    "icd_name": "Other epilepsy"
+  },
+  {
+    "id": "539",
+    "icd_code": null,
+    "name": "Premature ovarian failure 7",
+    "icd_name": null
+  },
+  {
+    "id": "540",
+    "icd_code": "Q99.1",
+    "name": "46,xy sex reversal",
+    "icd_name": "46,XX true hermaphrodite"
+  },
+  {
+    "id": "541",
+    "icd_code": "E88.8",
+    "name": "Encephalopathy, lethal, due to defective mitochondrial and peroxisomal fission",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "542",
+    "icd_code": null,
+    "name": "Systemic lupus erythematosus, susceptibility to, 11",
+    "icd_name": null
+  },
+  {
+    "id": "543",
+    "icd_code": "Q77.2",
+    "name": "Short-rib thoracic dysplasia",
+    "icd_name": "Short rib syndrome"
+  },
+  {
+    "id": "544",
+    "icd_code": "E74.4",
+    "name": "Glycogen storage disease xi",
+    "icd_name": "Disorders of pyruvate metabolism and gluconeogenesis"
+  },
+  {
+    "id": "545",
+    "icd_code": null,
+    "name": "Buruli ulcer, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "546",
+    "icd_code": null,
+    "name": "Warsaw breakage syndrome",
+    "icd_name": null
+  },
+  {
+    "id": "547",
+    "icd_code": "Q74.8",
+    "name": "Spondyloepiphyseal dysplasia with congenital joint dislocations",
+    "icd_name": "Other specified congenital malformations of limb(s)"
+  },
+  {
+    "id": "548",
+    "icd_code": "E71.3",
+    "name": "Mitochondrial complex i deficiency due to acad9 deficiency",
+    "icd_name": "Disorders of fatty-acid metabolism"
+  },
+  {
+    "id": "549",
+    "icd_code": "Q87.8",
+    "name": "Johanson-blizzard syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "550",
+    "icd_code": "E78.6",
+    "name": "Hypoalphalipoproteinemia, primary",
+    "icd_name": "Lipoprotein deficiency"
+  },
+  {
+    "id": "551",
+    "icd_code": "E78.6",
+    "name": "Tangier disease",
+    "icd_name": "Lipoprotein deficiency"
+  },
+  {
+    "id": "552",
+    "icd_code": "E13",
+    "name": "Maturity-onset diabetes of the young, type 14",
+    "icd_name": "Other specified diabetes mellitus"
+  },
+  {
+    "id": "553",
+    "icd_code": null,
+    "name": "Hepatitis b virus, susceptibility to",
+    "icd_name": null
+  },
+  {
+    "id": "554",
+    "icd_code": "Q77.7",
+    "name": "Spondyloepimetaphyseal dysplasia with joint laxity, type 1, with or without fractures",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "555",
+    "icd_code": "Q79.6",
+    "name": "Ehlers-danlos syndrome, progeroid type, 2",
+    "icd_name": "Ehlers-Danlos syndrome"
+  },
+  {
+    "id": "556",
+    "icd_code": "G71.3",
+    "name": "Myopathy, lactic acidosis, and siderblastic anemia",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "557",
+    "icd_code": "Q68.8",
+    "name": "Lethal congenital contracture syndrome",
+    "icd_name": "Other specified congenital musculoskeletal deformities"
+  },
+  {
+    "id": "558",
+    "icd_code": "E27.1",
+    "name": "Glucocorticoid deficiency",
+    "icd_name": "Primary adrenocortical insufficiency"
+  },
+  {
+    "id": "559",
+    "icd_code": "Q87.0",
+    "name": "Fraser syndrome",
+    "icd_name": "Congenital malformation syndromes predominantly affecting facial appearance"
+  },
+  {
+    "id": "560",
+    "icd_code": "G71.3",
+    "name": "Cardioencephalomyopathy, fatal infantile, due to cytochrome c oxidase deficiency 1",
+    "icd_name": "Mitochondrial myopathy, not elsewhere classified"
+  },
+  {
+    "id": "561",
+    "icd_code": null,
+    "name": "Myopia",
+    "icd_name": null
+  },
+  {
+    "id": "562",
+    "icd_code": "H90.3",
+    "name": "Deafness, autosomal dominant",
+    "icd_name": "Sensorineural hearing loss, bilateral"
+  },
+  {
+    "id": "563",
+    "icd_code": "H35.5",
+    "name": "Leber congenital amaurosis",
+    "icd_name": "Hereditary retinal dystrophy"
+  },
+  {
+    "id": "564",
+    "icd_code": null,
+    "name": "Renal-hepatic-pancreatic dysplasia",
+    "icd_name": null
+  },
+  {
+    "id": "565",
+    "icd_code": "Q61.9",
+    "name": "Meckel syndrome",
+    "icd_name": "Cystic kidney disease, unspecified"
+  },
+  {
+    "id": "566",
+    "icd_code": "Q61.5",
+    "name": "Nephronophthisis",
+    "icd_name": "Medullary cystic kidney"
+  },
+  {
+    "id": "567",
+    "icd_code": "G11.1",
+    "name": "Spinocerebellar ataxia, autosomal recessive 13",
+    "icd_name": "Early-onset cerebellar ataxia"
+  },
+  {
+    "id": "568",
+    "icd_code": null,
+    "name": "Ataxia, sensory, 1, autosomal dominant",
+    "icd_name": null
+  },
+  {
+    "id": "569",
+    "icd_code": "C92.4",
+    "name": "Acute promyelocytic leukemia",
+    "icd_name": "Acute promyelocytic leukaemia [PML]"
+  },
+  {
+    "id": "570",
+    "icd_code": "E77.0",
+    "name": "Mucolipidosis iii gamma",
+    "icd_name": "Defects in post-translational modification of lysosomal enzymes"
+  },
+  {
+    "id": "571",
+    "icd_code": null,
+    "name": "Lactose intolerance, adult type",
+    "icd_name": null
+  },
+  {
+    "id": "572",
+    "icd_code": "Q04.3",
+    "name": "Pontocerebellar hypoplasia",
+    "icd_name": "Other reduction deformities of brain"
+  },
+  {
+    "id": "573",
+    "icd_code": "E88.8",
+    "name": "Multiple mitochondrial dysfunctions syndrome",
+    "icd_name": "Other specified metabolic disorders"
+  },
+  {
+    "id": "574",
+    "icd_code": "Q04.2",
+    "name": "Holoprosencephaly",
+    "icd_name": "Holoprosencephaly"
+  },
+  {
+    "id": "575",
+    "icd_code": "Q04.2",
+    "name": "Solitary median maxillary central incisor",
+    "icd_name": "Holoprosencephaly"
+  },
+  {
+    "id": "576",
+    "icd_code": "Q07.8",
+    "name": "Hemorrhagic destruction of the brain, subependymal calcification, and cataracts",
+    "icd_name": "Other specified congenital malformations of nervous system"
+  },
+  {
+    "id": "577",
+    "icd_code": "Q77.7",
+    "name": "Spondylometaepiphyseal dysplasia, short limb-hand type",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "578",
+    "icd_code": "B00.4+",
+    "name": "Encephalopathy, acute, infection-induced",
+    "icd_name": null
+  },
+  {
+    "id": "579",
+    "icd_code": "Q61.1",
+    "name": "Diabetes mellitus, neonatal, with congenital hypothyroidism",
+    "icd_name": "Polycystic kidney, autosomal recessive"
+  },
+  {
+    "id": "580",
+    "icd_code": "Q87.8",
+    "name": "Burn-mckeown syndrome",
+    "icd_name": "Other specified congenital malformation syndromes, not elsewhere classified"
+  },
+  {
+    "id": "581",
+    "icd_code": "Q87.1",
+    "name": "Microcephalic osteodysplastic primordial dwarfism, type ii",
+    "icd_name": "Congenital malformation syndromes predominantly associated with short stature"
+  },
+  {
+    "id": "582",
+    "icd_code": "D82.8",
+    "name": "Immunodeficiency due to defect in mapbp-interacting protein",
+    "icd_name": "Immunodeficiency associated with other specified major defects"
+  },
+  {
+    "id": "583",
+    "icd_code": "K00.5",
+    "name": "Amelogenesis imperfecta",
+    "icd_name": "Hereditary disturbances in tooth structure, not elsewhere classified"
+  },
+  {
+    "id": "584",
+    "icd_code": "H35.5",
+    "name": "Sorsby fundus dystrophy",
+    "icd_name": "Hereditary retinal dystrophy"
+  },
+  {
+    "id": "585",
+    "icd_code": null,
+    "name": "Trypsinogen deficiency",
+    "icd_name": null
+  },
+  {
+    "id": "586",
+    "icd_code": "K86.1",
+    "name": "Pancreatitis, hereditary",
+    "icd_name": "Other chronic pancreatitis"
+  },
+  {
+    "id": "587",
+    "icd_code": "M93.2",
+    "name": "Osteochondritis dissecans, short stature, and early-onset osteoarthritis",
+    "icd_name": "Osteochondritis dissecans"
+  },
+  {
+    "id": "588",
+    "icd_code": "Q77.7",
+    "name": "Spondyloepiphyseal dysplasia, kimberley type",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "589",
+    "icd_code": "Q77.7",
+    "name": "Spondyloepimetaphyseal dysplasia, aggrecan type",
+    "icd_name": "Spondyloepiphyseal dysplasia"
+  },
+  {
+    "id": "590",
+    "icd_code": "K00.5",
+    "name": "Dentin dysplasia, type i",
+    "icd_name": "Hereditary disturbances in tooth structure, not elsewhere classified"
+  },
+  {
+    "id": "591",
+    "icd_code": "C64",
+    "name": "Renal cell carcinoma, nonpapillary",
+    "icd_name": "Malignant neoplasm of kidney, except renal pelvis"
+  }
+]

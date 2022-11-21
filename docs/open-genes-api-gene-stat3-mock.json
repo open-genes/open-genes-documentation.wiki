@@ -1,0 +1,688 @@
+{
+  "id": 22,
+  "origin": {
+    "id": 10,
+    "phylum": "Metazoa",
+    "age": "800–900",
+    "order": 4
+  },
+  "homologueTaxon": "Euteleostomi",
+  "symbol": "STAT3",
+  "aliases": [
+    "ADMIO",
+    "ADMIO1",
+    "APRF",
+    "HIES"
+  ],
+  "name": "signal transducer and activator of transcription 3 (acute-phase response factor)",
+  "diseases": {
+    "53": {
+      "icd_id": "D82.4",
+      "name": "Hyper-ige recurrent infection syndrome, autosomal dominant"
+    },
+    "54": {
+      "icd_id": "M35.8",
+      "name": "Autoimmune disease, multisystem, infantile-onset"
+    }
+  },
+  "diseaseCategories": {
+    "D80-D89": {
+      "icd_category_name": "Certain disorders involving the immune mechanism"
+    },
+    "M30-M36": {
+      "icd_category_name": "Systemic connective tissue disorders"
+    }
+  },
+  "ncbiId": "6774",
+  "uniprot": "STAT3_HUMAN",
+  "commentEvolution": "STAT ortholog found in Dictyostelium [10.1242/jcs.064436], pointing ancestral gene origin to first metazoans. STAT family expanded in an early lineage of chordates by local duplications [10.1371/journal.pone.0032777]. Cluster organization of STAT genes is maintained in mammals, this may indicate the functional importance of such organization [10.4161/jkst.19418].\r\nSTAT3 shares the same cluster with its closest paralog STAT5 and appeared before the divergence of fishes and tetrapods [10.1371/journal.pone.0032777, 10.4161/jkst.19418]. There is evidence for STAT3 to be involved in the regulation of primate female reproductory system [10.1096/fj.12-225664].\r\n",
+  "commentFunction": "",
+  "descriptionNCBI": "The protein encoded by this gene is a member of the STAT protein family. In response to cytokines and growth factors, STAT family members are phosphorylated by the receptor associated kinases, and then form homo- or heterodimers that translocate to the cell nucleus where they act as transcription activators. This protein is activated through phosphorylation in response to various cytokines and growth factors including IFNs, EGF, IL5, IL6, HGF, LIF and BMP2. This protein mediates the expression of a variety of genes in response to cell stimuli, and thus plays a key role in many cellular processes such as cell growth and apoptosis. The small GTPase Rac1 has been shown to bind and regulate the activity of this protein. PIAS3 protein is a specific inhibitor of this protein. This gene also plays a role in regulating host response to viral and bacterial infections. Mutations in this gene are associated with infantile-onset multisystem autoimmune disease and hyper-immunoglobulin E syndrome. [provided by RefSeq, Aug 2020].",
+  "descriptionOG": "",
+  "commentCause": {
+    "8": "Age-related changes in gene expression/protein activity in mammals",
+    "10": "Gene regulates aging-related genes"
+  },
+  "commentAging": "",
+  "commentsReferenceLinks": [
+
+  ],
+  "rating": null,
+  "functionalClusters": [
+    {
+      "id": 30,
+      "name": "cardiovascular system"
+    }
+  ],
+  "researches": {
+    "increaseLifespan": [
+
+    ],
+    "geneAssociatedWithProgeriaSyndromes": [
+
+    ],
+    "geneAssociatedWithLongevityEffects": [
+
+    ],
+    "ageRelatedChangesOfGene": [
+      {
+        "changeType": "decreased gene expression",
+        "sample": "brain",
+        "modelOrganism": "rats",
+        "organismLine": "Sprague Dawley",
+        "ageFrom": "3 months",
+        "ageTo": "26 months",
+        "valueForMale": "86%",
+        "valueForFemale": "",
+        "valueForAll": "",
+        "measurementType": "protein",
+        "doi": "10.1016/S0736-5748(00)00007-1",
+        "pmid": "",
+        "comment": "The Stat3 protein level was investigated in different parts of the male rats brain (cerebral cortex, striatum and hippocampus). In all brain areas age-dependent decrease in the immunoreactive band at 92 kDa (Stat3 molecular weight) was observed. Stat3 levels were normalized over a-tubulin content, used as internal\r\nstandard."
+      },
+      {
+        "changeType": "decreased gene expression",
+        "sample": "brain",
+        "modelOrganism": "rats",
+        "organismLine": "Sprague Dawley",
+        "ageFrom": "3 months",
+        "ageTo": "8 months",
+        "valueForMale": "43%",
+        "valueForFemale": "",
+        "valueForAll": "",
+        "measurementType": "protein",
+        "doi": "10.1016/S0736-5748(00)00007-1",
+        "pmid": "",
+        "comment": "The Stat3 protein level was investigated in different parts of the male rats brain (cerebral cortex, striatum and hippocampus). In all brain areas age-dependent decrease in the immunoreactive band at 92 kDa (Stat3 molecular weight) was observed. Stat3 levels were normalized over a-tubulin content, used as internal\r\nstandard."
+      }
+    ],
+    "interventionToGeneImprovesVitalProcesses": [
+
+    ],
+    "proteinRegulatesOtherGenes": [
+      {
+        "proteinActivity": "upregulates",
+        "regulationType": "gene expression",
+        "doi": "10.1007/s11427-014-4652-z",
+        "pmid": "",
+        "comment": "Direct binding of STAT3 to SB3 site of AHSP promoter was confirmed with EMSA assays. ChIP analysis showed binding of STAT3 to AHSP promoter and binding was significantly augmented with IL6 stimulation and upon α-globin overexpression. AHSP regulation mediated by the redox-sensitive STAT3 signaling pathway. AHSP expression increased in K562 cells upon cytokine IL-6-induced STAT3 activation and decreased in STAT3 knock-down K562 cells.",
+        "regulatedGene": {
+          "id": "464",
+          "symbol": "AHSP",
+          "name": "alpha hemoglobin stabilizing protein",
+          "ncbiId": "51327"
+        }
+      }
+    ],
+    "additionalEvidences": [
+
+    ]
+  },
+  "expression": [
+    {
+      "name": "gall bladder",
+      "exp_rpkm": "47.5035"
+    },
+    {
+      "name": "lung",
+      "exp_rpkm": "47.3202"
+    },
+    {
+      "name": "appendix",
+      "exp_rpkm": "45.3736"
+    },
+    {
+      "name": "esophagus",
+      "exp_rpkm": "38.9891"
+    },
+    {
+      "name": "spleen",
+      "exp_rpkm": "36.9613"
+    },
+    {
+      "name": "urinary bladder",
+      "exp_rpkm": "35.3414"
+    },
+    {
+      "name": "bone marrow",
+      "exp_rpkm": "34.6391"
+    },
+    {
+      "name": "prostate",
+      "exp_rpkm": "34.4773"
+    },
+    {
+      "name": "fat",
+      "exp_rpkm": "33.1892"
+    },
+    {
+      "name": "colon",
+      "exp_rpkm": "32.8961"
+    },
+    {
+      "name": "kidney",
+      "exp_rpkm": "30.9995"
+    },
+    {
+      "name": "adrenal",
+      "exp_rpkm": "30.6901"
+    },
+    {
+      "name": "liver",
+      "exp_rpkm": "29.8047"
+    },
+    {
+      "name": "lymph node",
+      "exp_rpkm": "29.7065"
+    },
+    {
+      "name": "thyroid",
+      "exp_rpkm": "29.0025"
+    },
+    {
+      "name": "small intestine",
+      "exp_rpkm": "28.8051"
+    },
+    {
+      "name": "endometrium",
+      "exp_rpkm": "28.666"
+    },
+    {
+      "name": "placenta",
+      "exp_rpkm": "28.6051"
+    },
+    {
+      "name": "skin",
+      "exp_rpkm": "26.7683"
+    },
+    {
+      "name": "duodenum",
+      "exp_rpkm": "22.4696"
+    },
+    {
+      "name": "stomach",
+      "exp_rpkm": "22.0022"
+    },
+    {
+      "name": "brain",
+      "exp_rpkm": "20.2453"
+    },
+    {
+      "name": "testis",
+      "exp_rpkm": "19.6685"
+    },
+    {
+      "name": "heart",
+      "exp_rpkm": "19.4714"
+    },
+    {
+      "name": "ovary",
+      "exp_rpkm": "17.2201"
+    },
+    {
+      "name": "salivary gland",
+      "exp_rpkm": "9.54349"
+    },
+    {
+      "name": "pancreas",
+      "exp_rpkm": "7.62648"
+    }
+  ],
+  "functions": [
+
+  ],
+  "proteinClasses": [
+    "Cancer-related",
+    "Disease related genes",
+    "Plasma proteins",
+    "Predicted intracellular proteins",
+    "Transcription factors"
+  ],
+  "expressionChange": 1,
+  "band": "17q21.31",
+  "locationStart": "42313325",
+  "locationEnd": "42388495",
+  "orientation": "-1",
+  "accPromoter": "",
+  "accOrf": "NM_003150",
+  "accCds": "NP_003141",
+  "terms": {
+    "biological_process": [
+      {
+        "122": "negative regulation of transcription by RNA polymerase II"
+      },
+      {
+        "1659": "temperature homeostasis"
+      },
+      {
+        "1754": "eye photoreceptor cell differentiation"
+      },
+      {
+        "122": "negative regulation of transcription by RNA polymerase II"
+      },
+      {
+        "1659": "temperature homeostasis"
+      },
+      {
+        "1754": "eye photoreceptor cell differentiation"
+      }
+    ],
+    "cellular_component": [
+      {
+        "790": "nuclear chromatin"
+      },
+      {
+        "5634": "nucleus"
+      },
+      {
+        "790": "nuclear chromatin"
+      },
+      {
+        "5634": "nucleus"
+      }
+    ],
+    "molecular_activity": [
+      {
+        "978": "RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+      },
+      {
+        "981": "DNA-binding transcription factor activity, RNA polymerase II-specific"
+      },
+      {
+        "1103": "RNA polymerase II repressing transcription factor binding"
+      },
+      {
+        "1228": "DNA-binding transcription activator activity, RNA polymerase II-specific"
+      },
+      {
+        "3677": "DNA binding"
+      },
+      {
+        "3700": "DNA-binding transcription factor activity"
+      },
+      {
+        "4879": "nuclear receptor activity"
+      },
+      {
+        "5515": "protein binding"
+      },
+      {
+        "978": "RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+      },
+      {
+        "981": "DNA-binding transcription factor activity, RNA polymerase II-specific"
+      },
+      {
+        "1103": "RNA polymerase II repressing transcription factor binding"
+      },
+      {
+        "1228": "DNA-binding transcription activator activity, RNA polymerase II-specific"
+      },
+      {
+        "3677": "DNA binding"
+      },
+      {
+        "3700": "DNA-binding transcription factor activity"
+      },
+      {
+        "4879": "nuclear receptor activity"
+      },
+      {
+        "5515": "protein binding"
+      }
+    ]
+  },
+  "orthologs": {
+    "Stat3": "",
+    "Mus musculus": "Stat3",
+    "Rattus norvegicus": "stat3",
+    "Danio rerio": "Stat92E",
+    "Drosophila melanogaster": "sta-1",
+    "Caenorhabditis elegans": ""
+  },
+  "why": [
+    "downstream"
+  ],
+  "timestamp": 1628245762,
+  "human_protein_atlas": {
+    "Gene": "STAT3",
+    "GeneSynonym": [
+      "APRF"
+    ],
+    "Ensembl": "ENSG00000168610",
+    "GeneDescription": "Signal transducer and activator of transcription 3",
+    "Uniprot": [
+      "P40763"
+    ],
+    "Chromosome": "17",
+    "Position": "42313324-42388568",
+    "ProteinClass": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Transcription factors"
+    ],
+    "BiologicalProcess": [
+      "Host-virus interaction",
+      "Transcription",
+      "Transcription regulation"
+    ],
+    "MolecularFunction": [
+      "Activator",
+      "DNA-binding"
+    ],
+    "DiseaseInvolvement": [
+      "Cancer-related genes",
+      "Diabetes mellitus",
+      "Disease mutation",
+      "Dwarfism"
+    ],
+    "Evidence": "Evidence at protein level",
+    "HPAEvidence": "Evidence at protein level",
+    "UniProtEvidence": "Evidence at protein level",
+    "NeXtProtEvidence": "Evidence at protein level",
+    "MSEvidence": "Evidence at protein level",
+    "RNATissueSpecificity": "Low tissue specificity",
+    "RNATissueDistribution": "Detected in all",
+    "RNATissueSpecificityScore": null,
+    "RNATissueSpecificNX": null,
+    "RNACellLineSpecificity": "Low cell line specificity",
+    "RNACellLineDistribution": "Detected in many",
+    "RNACellLineSpecificityScore": null,
+    "RNACellLineSpecificNX": null,
+    "RNACancerSpecificity": "Low cancer specificity",
+    "RNACancerDistribution": "Detected in all",
+    "RNACancerSpecificityScore": null,
+    "RNACancerSpecificFPKM": null,
+    "RNABrainRegionalSpecificity": "Low region specificity",
+    "RNABrainRegionalDistribution": "Detected in all",
+    "RNABrainRegionalSpecificityScore": null,
+    "RNABrainRegionalSpecificNX": null,
+    "RNABloodCellSpecificity": "Low cell type specificity",
+    "RNABloodCellDistribution": "Detected in all",
+    "RNABloodCellSpecificityScore": null,
+    "RNABloodCellSpecificNX": null,
+    "RNABloodLineageSpecificity": "Low lineage specificity",
+    "RNABloodLineageDistribution": "Detected in all",
+    "RNABloodLineageSpecificityScore": null,
+    "RNABloodLineageSpecificNX": null,
+    "RNAMouseBrainRegionalSpecificity": "Low region specificity",
+    "RNAMouseBrainRegionalDistribution": "Detected in all",
+    "RNAMouseBrainRegionalSpecificityScore": null,
+    "RNAMouseBrainRegionalSpecificPTPM": null,
+    "RNAPigBrainRegionalSpecificity": "Low region specificity",
+    "RNAPigBrainRegionalDistribution": "Detected in all",
+    "RNAPigBrainRegionalSpecificityScore": null,
+    "RNAPigBrainRegionalSpecificPTPM": null,
+    "Antibody": [
+      "HPA001671",
+      "CAB003859",
+      "HPA058603",
+      "CAB068241",
+      "CAB068242"
+    ],
+    "ReliabilityIH": "Supported",
+    "ReliabilityMouseBrain": null,
+    "ReliabilityIF": "Supported",
+    "SubcellularLocation": [
+      "Nucleoplasm",
+      "Cytosol"
+    ],
+    "SecretomeLocation": null,
+    "BloodConcentrationConcBloodIMPgL": "220000",
+    "BloodConcentrationConcBloodMSPgL": "220000",
+    "SubcellularMainLocation": [
+      "Nucleoplasm",
+      "Cytosol"
+    ],
+    "SubcellularAdditionalLocation": null,
+    "AntibodyRRID": {
+      "CAB003859": "AB_347629",
+      "CAB068241": null,
+      "CAB068242": null,
+      "HPA001671": "AB_1080102",
+      "HPA058603": null
+    },
+    "PathologyPrognosticsBreastCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "1.83e-2"
+    },
+    "PathologyPrognosticsCervicalCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "2.42e-1"
+    },
+    "PathologyPrognosticsColorectalCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "9.23e-3"
+    },
+    "PathologyPrognosticsEndometrialCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "2.91e-1"
+    },
+    "PathologyPrognosticsGlioma": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "5.59e-3"
+    },
+    "PathologyPrognosticsHeadAndNeckCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "1.78e-2"
+    },
+    "PathologyPrognosticsLiverCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "8.26e-2"
+    },
+    "PathologyPrognosticsLungCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "1.51e-1"
+    },
+    "PathologyPrognosticsMelanoma": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "1.32e-1"
+    },
+    "PathologyPrognosticsOvarianCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "1.77e-1"
+    },
+    "PathologyPrognosticsPancreaticCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "2.21e-1"
+    },
+    "PathologyPrognosticsProstateCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "1.26e-1"
+    },
+    "PathologyPrognosticsRenalCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "6.47e-3"
+    },
+    "PathologyPrognosticsStomachCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "7.75e-3"
+    },
+    "PathologyPrognosticsTestisCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "2.21e-2"
+    },
+    "PathologyPrognosticsThyroidCancer": {
+      "PrognosticType": "favourable",
+      "IsPrognostic": false,
+      "PVal": "7.63e-2"
+    },
+    "PathologyPrognosticsUrothelialCancer": {
+      "PrognosticType": "unfavourable",
+      "IsPrognostic": false,
+      "PVal": "1.61e-1"
+    },
+    "TissueRNAAdiposeTissueNX": "44.6",
+    "TissueRNAAdrenalGlandNX": "30.7",
+    "TissueRNAAmygdalaNX": "23.2",
+    "TissueRNAAppendixNX": "34.4",
+    "TissueRNABasalGangliaNX": "27.5",
+    "TissueRNABoneMarrowNX": "35.3",
+    "TissueRNABreastNX": "49.3",
+    "TissueRNACerebellumNX": "15.7",
+    "TissueRNACerebralCortexNX": "23.5",
+    "TissueRNACervixUterineNX": "25.1",
+    "TissueRNAColonNX": "31.5",
+    "TissueRNACorpusCallosumNX": "18.4",
+    "TissueRNADuctusDeferensNX": "21.7",
+    "TissueRNADuodenumNX": "20.5",
+    "TissueRNAEndometrium1NX": "33.2",
+    "TissueRNAEpididymisNX": "27.4",
+    "TissueRNAEsophagusNX": "36.4",
+    "TissueRNAFallopianTubeNX": "32.7",
+    "TissueRNAGallbladderNX": "34.0",
+    "TissueRNAHeartMuscleNX": "82.9",
+    "TissueRNAHippocampalFormationNX": "20.1",
+    "TissueRNAHypothalamusNX": "14.7",
+    "TissueRNAKidneyNX": "34.5",
+    "TissueRNALiverNX": "90.0",
+    "TissueRNALungNX": "45.7",
+    "TissueRNALymphNodeNX": "45.5",
+    "TissueRNAMidbrainNX": "26.0",
+    "TissueRNAOlfactoryRegionNX": "11.1",
+    "TissueRNAOvaryNX": "40.6",
+    "TissueRNAPancreasNX": "32.1",
+    "TissueRNAParathyroidGlandNX": "18.6",
+    "TissueRNAPituitaryGlandNX": "27.9",
+    "TissueRNAPlacentaNX": "24.6",
+    "TissueRNAPonsAndMedullaNX": "27.6",
+    "TissueRNAProstateNX": "28.9",
+    "TissueRNARectumNX": "21.8",
+    "TissueRNARetinaNX": "24.3",
+    "TissueRNASalivaryGlandNX": "29.3",
+    "TissueRNASeminalVesicleNX": "22.9",
+    "TissueRNASkeletalMuscleNX": "53.4",
+    "TissueRNASkin1NX": "28.4",
+    "TissueRNASmallIntestineNX": "28.6",
+    "TissueRNASmoothMuscleNX": "49.7",
+    "TissueRNASpinalCordNX": "25.1",
+    "TissueRNASpleenNX": "41.4",
+    "TissueRNAStomach1NX": "29.4",
+    "TissueRNATestisNX": "15.4",
+    "TissueRNAThalamusNX": "25.7",
+    "TissueRNAThymusNX": "16.8",
+    "TissueRNAThyroidGlandNX": "38.0",
+    "TissueRNATongueNX": "31.2",
+    "TissueRNATonsilNX": "28.8",
+    "TissueRNAUrinaryBladderNX": "40.4",
+    "TissueRNAVaginaNX": "53.1",
+    "TissueRNABCellsNX": "10.8",
+    "TissueRNADendriticCellsNX": "13.7",
+    "TissueRNAGranulocytesNX": "69.7",
+    "TissueRNAMonocytesNX": "20.2",
+    "TissueRNANKCellsNX": "13.9",
+    "TissueRNATCellsNX": "21.7",
+    "TissueRNATotalPBMCNX": "26.7",
+    "CellRNAA431NX": "16.6",
+    "CellRNAA549NX": "31.7",
+    "CellRNAAF22NX": "14.0",
+    "CellRNAAN3CANX": "13.8",
+    "CellRNAASCDiffNX": "30.0",
+    "CellRNAASCTERT1NX": "28.6",
+    "CellRNABEWONX": "10.2",
+    "CellRNABJNX": "19.6",
+    "CellRNABJHTERT+NX": "24.9",
+    "CellRNABJHTERT+SV40LargeT+NX": "17.0",
+    "CellRNABJHTERT+SV40LargeT+RasG12VNX": "16.6",
+    "CellRNACACO2NX": "8.3",
+    "CellRNACAPAN2NX": "16.2",
+    "CellRNADaudiNX": "5.2",
+    "CellRNAEFO21NX": "19.4",
+    "CellRNAFHDFTERT166NX": "19.4",
+    "CellRNAHaCaTNX": "25.5",
+    "CellRNAHAP1NX": "12.7",
+    "CellRNAHBEC3KTNX": "20.0",
+    "CellRNAHBFTERT88NX": "13.9",
+    "CellRNAHDLM2NX": "43.0",
+    "CellRNAHEK293NX": "8.7",
+    "CellRNAHELNX": "36.2",
+    "CellRNAHeLaNX": "19.3",
+    "CellRNAHepG2NX": "17.1",
+    "CellRNAHHSteCNX": "22.2",
+    "CellRNAHL60NX": "8.8",
+    "CellRNAHMC1NX": "23.6",
+    "CellRNAHSkMCNX": "44.6",
+    "CellRNAHTCEpiNX": "19.7",
+    "CellRNAHTECSVTERT24BNX": "13.5",
+    "CellRNAHTERTHME1NX": "19.6",
+    "CellRNAHUVECTERT2NX": "23.0",
+    "CellRNAK562NX": "22.2",
+    "CellRNAKarpas707NX": "16.6",
+    "CellRNALHCNM2NX": "11.2",
+    "CellRNAMCF7NX": "11.8",
+    "CellRNAMOLT4NX": "32.6",
+    "CellRNANB4NX": "8.8",
+    "CellRNANTERA2NX": "8.1",
+    "CellRNAPC3NX": "0.0",
+    "CellRNAREHNX": "7.2",
+    "CellRNARH30NX": "37.4",
+    "CellRNARPMI8226NX": "7.7",
+    "CellRNARPTECTERT1NX": "26.9",
+    "CellRNART4NX": "21.7",
+    "CellRNASCLC21HNX": "12.9",
+    "CellRNASHSY5YNX": "8.4",
+    "CellRNASiHaNX": "22.6",
+    "CellRNASKBR3NX": "53.6",
+    "CellRNASKMEL30NX": "8.1",
+    "CellRNAT47dNX": "28.1",
+    "CellRNATHP1NX": "13.3",
+    "CellRNATIMENX": "19.4",
+    "CellRNAU138MGNX": "26.3",
+    "CellRNAU2OSNX": "13.5",
+    "CellRNAU2197NX": "15.6",
+    "CellRNAU251MGNX": "16.0",
+    "CellRNAU26670NX": "25.7",
+    "CellRNAU26684NX": "20.0",
+    "CellRNAU698NX": "4.4",
+    "CellRNAU87MGNX": "16.3",
+    "CellRNAU937NX": "9.4",
+    "CellRNAWM115NX": "11.6",
+    "BloodRNABasophilNX": "26.2",
+    "BloodRNAClassicalMonocyteNX": "19.4",
+    "BloodRNAEosinophilNX": "24.9",
+    "BloodRNAGdTCellNX": "21.7",
+    "BloodRNAIntermediateMonocyteNX": "20.2",
+    "BloodRNAMAITTCellNX": "17.3",
+    "BloodRNAMemoryBCellNX": "10.8",
+    "BloodRNAMemoryCD4TCellNX": "16.0",
+    "BloodRNAMemoryCD8TCellNX": "16.8",
+    "BloodRNAMyeloidDCNX": "13.7",
+    "BloodRNANaiveBCellNX": "10.4",
+    "BloodRNANaiveCD4TCellNX": "16.6",
+    "BloodRNANaiveCD8TCellNX": "15.8",
+    "BloodRNANeutrophilNX": "69.7",
+    "BloodRNANKCellNX": "13.9",
+    "BloodRNANonClassicalMonocyteNX": "18.7",
+    "BloodRNAPlasmacytoidDCNX": "7.5",
+    "BloodRNATRegNX": "12.0",
+    "BloodRNATotalPBMCNX": "26.7",
+    "BrainRNAAmygdalaNX": "23.2",
+    "BrainRNABasalGangliaNX": "27.5",
+    "BrainRNACerebellumNX": "15.7",
+    "BrainRNACerebralCortexNX": "23.5",
+    "BrainRNAHippocampalFormationNX": "20.1",
+    "BrainRNAHypothalamusNX": "14.7",
+    "BrainRNAMidbrainNX": "26.0",
+    "BrainRNAOlfactoryRegionNX": "11.1",
+    "BrainRNAPonsAndMedullaNX": "27.6",
+    "BrainRNAThalamusNX": "25.7"
+  },
+  "ensembl": "ENSG00000168610"
+}

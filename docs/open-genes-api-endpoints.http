@@ -1,0 +1,47 @@
+###Получить список генов
+GET https://open-genes.com/api/gene?lang=ru
+
+<> open-genes-api-gene-mock.json
+### Как меняется экспрессия с возрастом
+### expressionChange: 0 | 1 | 2 | 3 |
+### 0 — нет данных
+### 1 — понижается
+### 2 — повышается
+### 3 — неоднозначно
+
+### Заболевания, связанные с геном
+### diseases: id: {omim_id: string, name: string}
+### icd_code — код заболевания по МКБ (ICD)
+### name — название на выбранном языке
+
+### Группы заболеваний, связанные с геном
+### diseaseCategories: icd_code: {icd_category_name: string}
+### icd_code — код заболевания по МКБ (ICD)
+### icd_category_name — название группы на выбранном языке
+
+### Почему ген относится к старению
+### commentCause: {number: string}
+### id причины отбора гена в базу и текстовый комментарий на выбранном языке
+
+###Получить данные по одному гену
+GET https://open-genes.com/api/gene/STAT3?lang=ru
+
+<> open-genes-api-gene-stat3-mock.json
+### поля те же
+
+###Получить список всех заболеваний
+GET https://open-genes.com/api/disease
+
+<> open-genes-api-disease-mock.json
+### array {id: string, icd_code: string, icd_name: string, name: string}
+### icd_code — код заболевания по МКБ (ICD)
+### icd_name — название в МКБ на выбранном языке
+### name — название в нашей базе на выбранном языке
+
+###Получить список всех категорий заболеваний
+GET https://open-genes.com/api/disease-category
+
+<> open-genes-api-disease-category-mock.json
+### array {icd_code: string, icd_category_name: string}
+### icd_code — код заболевания по МКБ (ICD)
+### icd_category_name — название в МКБ на выбранном языке

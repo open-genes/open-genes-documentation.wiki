@@ -1,0 +1,9011 @@
+[
+  {
+    "id": 59,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "TCF3",
+    "aliases": [
+      "AGM8",
+      "E2A",
+      "E47",
+      "ITF1",
+      "TCF-3",
+      "VDIR",
+      "bHLHb21",
+      "p75"
+    ],
+    "diseases": {
+      "90": {
+        "icd_id": "C91.0",
+        "name": "Leukemia, acute lymphoblastic"
+      }
+    },
+    "name": "transcription factor 3",
+    "ncbiId": "6929",
+    "uniprot": "TFE2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628783051,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 65,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "HIF1A",
+    "aliases": [
+      "HIF-1-alpha",
+      "HIF-1A",
+      "HIF-1alpha",
+      "HIF1",
+      "HIF1-ALPHA",
+      "MOP1",
+      "PASD8",
+      "bHLHe78"
+    ],
+    "diseases": [
+
+    ],
+    "name": "hypoxia inducible factor 1, alpha subunit (basic helix-loop-helix transcription factor)",
+    "ncbiId": "3091",
+    "uniprot": "HIF1A_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 57,
+        "name": "eyesight"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628844905,
+    "commentCause": {
+      "4": "Association of the gene with accelerated aging in humans",
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 110,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "Eukaryota",
+    "symbol": "GTF2H2",
+    "aliases": [
+      "BTF2",
+      "BTF2P44",
+      "T-BTF2P44",
+      "TFIIH",
+      "p44"
+    ],
+    "diseases": [
+
+    ],
+    "name": "general transcription factor IIH, polypeptide 2, 44kDa",
+    "ncbiId": "2966",
+    "uniprot": "TF2H2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628688972,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 114,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "FAS",
+    "aliases": [
+      "ALPS1A",
+      "APO-1",
+      "APT1",
+      "CD95",
+      "FAS1",
+      "FASTM",
+      "TNFRSF6"
+    ],
+    "diseases": {
+      "160": {
+        "icd_id": "D47.9",
+        "name": "Autoimmune lymphoproliferative syndrome"
+      }
+    },
+    "name": "Fas cell surface death receptor",
+    "ncbiId": "355",
+    "uniprot": "TNR6_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627985988,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 157,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "Eukaryota",
+    "symbol": "MT-CO1",
+    "aliases": [
+      "COI",
+      "MTCO1"
+    ],
+    "diseases": {
+      "17": {
+        "icd_id": "C15-C26",
+        "name": "Colorectal cancer"
+      },
+      "194": {
+        "icd_id": "H90.3",
+        "name": "Deafness, nonsyndromic sensorineural, mitochondrial"
+      },
+      "195": {
+        "icd_id": "E88.8",
+        "name": "Mitochondrial complex iv deficiency"
+      },
+      "196": {
+        "icd_id": "R82.1",
+        "name": "Myoglobinuria, recurrent"
+      }
+    },
+    "name": "mitochondrially encoded cytochrome c oxidase I",
+    "ncbiId": "4512",
+    "uniprot": "COX1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628607409,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 195,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "HBP1",
+    "aliases": [
+
+    ],
+    "diseases": [
+
+    ],
+    "name": "HMG-box transcription factor 1",
+    "ncbiId": "26959",
+    "uniprot": "HBP1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628699512,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 325,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MT-RNR1",
+    "aliases": [
+      "MTRNR1"
+    ],
+    "diseases": {
+      "194": {
+        "icd_id": "H90.3",
+        "name": "Deafness, nonsyndromic sensorineural, mitochondrial"
+      }
+    },
+    "name": "mitochondrially encoded 12S RNA",
+    "ncbiId": "4549",
+    "uniprot": "MOTSC_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627995612,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 358,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "CAPG",
+    "aliases": [
+      "AFCP",
+      "HEL-S-66",
+      "MCP"
+    ],
+    "diseases": [
+
+    ],
+    "name": "capping actin protein, gelsolin like",
+    "ncbiId": "822",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627834876,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 368,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "ZC3HAV1",
+    "aliases": [
+      "ARTD13",
+      "FLB6421",
+      "PARP13",
+      "ZAP",
+      "ZC3H2",
+      "ZC3HDC2"
+    ],
+    "diseases": [
+
+    ],
+    "name": "zinc finger CCCH-type containing, antiviral 1",
+    "ncbiId": "56829",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627835321,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 371,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "ADAMTS20",
+    "aliases": [
+      "ADAM-TS20",
+      "ADAMTS-20",
+      "GON-1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "ADAM metallopeptidase with thrombospondin type 1 motif 20",
+    "ncbiId": "80070",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627835422,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 372,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "TUBB6",
+    "aliases": [
+      "FPVEPD",
+      "HsT1601",
+      "TUBB-5"
+    ],
+    "diseases": [
+
+    ],
+    "name": "tubulin beta 6 class V",
+    "ncbiId": "84617",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1626169792,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 381,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "ZFYVE9",
+    "aliases": [
+      "MADHIP",
+      "NSP",
+      "PPP1R173",
+      "SARA",
+      "SMADIP"
+    ],
+    "diseases": [
+
+    ],
+    "name": "zinc finger FYVE-type containing 9",
+    "ncbiId": "9372",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627836048,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "11": "Age-related changes in gene expression / protein activity in non-mammals",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 390,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MXRA8",
+    "aliases": [
+      "ASP3"
+    ],
+    "diseases": [
+
+    ],
+    "name": "matrix remodeling associated 8",
+    "ncbiId": "54587",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 52,
+        "name": "of fat/muscle mass ratio"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627990657,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 404,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "SUGP1",
+    "aliases": [
+      "F23858",
+      "RBP",
+      "SF4"
+    ],
+    "diseases": [
+
+    ],
+    "name": "SURP and G-patch domain containing 1",
+    "ncbiId": "57794",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627889726,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 413,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "BAD",
+    "aliases": [
+      "BBC2",
+      "BCL2L8"
+    ],
+    "diseases": [
+
+    ],
+    "name": "BCL2 associated agonist of cell death",
+    "ncbiId": "572",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 56,
+        "name": "apoptosis"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627890283,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 417,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "SRSF5",
+    "aliases": [
+      "HRS",
+      "SFRS5",
+      "SRP40"
+    ],
+    "diseases": [
+
+    ],
+    "name": "serine and arginine rich splicing factor 5",
+    "ncbiId": "6430",
+    "uniprot": "",
+    "functionalClusters": [
+
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627890388,
+    "commentCause": {
+      "4": "Association of the gene with accelerated aging in humans"
+    }
+  },
+  {
+    "id": 429,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "PDHB",
+    "aliases": [
+      "PDHBD",
+      "PDHE1-B",
+      "PDHE1B",
+      "PHE1B"
+    ],
+    "diseases": {
+      "370": {
+        "icd_id": "E74.4",
+        "name": "Pyruvate dehydrogenase complex deficiency"
+      }
+    },
+    "name": "pyruvate dehydrogenase E1 subunit beta",
+    "ncbiId": "5162",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628009061,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 430,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "TNS3",
+    "aliases": [
+      "TEM6",
+      "TENS1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "tensin 3",
+    "ncbiId": "64759",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1625064660,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 431,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "DGKZ",
+    "aliases": [
+      "DAGK5",
+      "DAGK6",
+      "DGK-ZETA",
+      "hDGKzeta"
+    ],
+    "diseases": [
+
+    ],
+    "name": "diacylglycerol kinase zeta",
+    "ncbiId": "8525",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628695857,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 432,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "FJX1",
+    "aliases": [
+
+    ],
+    "diseases": [
+
+    ],
+    "name": "four-jointed box kinase 1",
+    "ncbiId": "24147",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627891847,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 444,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "NIPBL",
+    "aliases": [
+      "CDLS",
+      "CDLS1",
+      "IDN3",
+      "IDN3-B",
+      "Scc2"
+    ],
+    "diseases": {
+      "372": {
+        "icd_id": "Q87.1",
+        "name": "Cornelia de lange syndrome"
+      }
+    },
+    "name": "NIPBL cohesin loading factor",
+    "ncbiId": "25836",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 15,
+        "name": "epigenetic changes"
+      },
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 20,
+        "name": "nucleus structure"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 33,
+        "name": "hemopoiesis"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 58,
+        "name": "cognitive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627892075,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 445,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "EGFL6",
+    "aliases": [
+      "MAEG",
+      "W80"
+    ],
+    "diseases": [
+
+    ],
+    "name": "EGF like domain multiple 6",
+    "ncbiId": "25975",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627892148,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 469,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "CYBB",
+    "aliases": [
+      "AMCBX2",
+      "CGD",
+      "CGDX",
+      "GP91-1",
+      "GP91-PHOX",
+      "GP91PHOX",
+      "IMD34",
+      "NOX2",
+      "p91-PHOX"
+    ],
+    "diseases": {
+      "390": {
+        "icd_id": "D84.8",
+        "name": "Immunodeficiency 34"
+      },
+      "391": {
+        "icd_id": "D71",
+        "name": "Granulomatous disease, chronic"
+      }
+    },
+    "name": "cytochrome b-245 beta chain",
+    "ncbiId": "1536",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 63,
+        "name": "renin-angiotensin-aldosterone system"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628670312,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 475,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "DHFR",
+    "aliases": [
+      "DHFRP1",
+      "DYR"
+    ],
+    "diseases": {
+      "394": {
+        "icd_id": "D52.8",
+        "name": "Megaloblastic anemia due to dihydrofolate reductase deficiency"
+      }
+    },
+    "name": "dihydrofolate reductase",
+    "ncbiId": "1719",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 18,
+        "name": "translation regulation"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627901758,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "11": "Age-related changes in gene expression / protein activity in non-mammals",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 476,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "TYMS",
+    "aliases": [
+      "HST422",
+      "TMS",
+      "TS"
+    ],
+    "diseases": [
+
+    ],
+    "name": "thymidylate synthetase",
+    "ncbiId": "7298",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 18,
+        "name": "translation regulation"
+      },
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627902697,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "11": "Age-related changes in gene expression / protein activity in non-mammals",
+      "18": "Change in gene expression in senescent cell culture"
+    }
+  },
+  {
+    "id": 521,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP9",
+    "aliases": [
+      "CLG4B",
+      "GELB",
+      "MANDP2",
+      "MMP-9"
+    ],
+    "diseases": {
+      "433": {
+        "icd_id": "Q78.5",
+        "name": "Metaphyseal anadysplasia 2"
+      }
+    },
+    "name": "matrix metallopeptidase 9",
+    "ncbiId": "4318",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628614707,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 522,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP2",
+    "aliases": [
+      "CLG4",
+      "CLG4A",
+      "MMP-2",
+      "MMP-II",
+      "MONA",
+      "TBE-1"
+    ],
+    "diseases": {
+      "432": {
+        "icd_id": "M89.5",
+        "name": "Multicentric osteolysis, nodulosis, and arthropathy"
+      }
+    },
+    "name": "matrix metallopeptidase 2",
+    "ncbiId": "4313",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628008396,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 523,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP7",
+    "aliases": [
+      "MMP-7",
+      "MPSL1",
+      "PUMP-1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "matrix metallopeptidase 7",
+    "ncbiId": "4316",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628009546,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 527,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP12",
+    "aliases": [
+      "HME",
+      "ME",
+      "MME",
+      "MMP-12"
+    ],
+    "diseases": [
+
+    ],
+    "name": "matrix metallopeptidase 12",
+    "ncbiId": "4321",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628011417,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence",
+      "18": "Change in gene expression in senescent cell culture"
+    }
+  },
+  {
+    "id": 528,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP13",
+    "aliases": [
+      "CLG3",
+      "MANDP1",
+      "MDST",
+      "MMP-13"
+    ],
+    "diseases": {
+      "429": {
+        "icd_id": "Q78.5",
+        "name": "Metaphyseal dysplasia, spahr type"
+      },
+      "430": {
+        "icd_id": "Q78.5",
+        "name": "Spondyloepimetaphyseal dysplasia, missouri type"
+      }
+    },
+    "name": "matrix metallopeptidase 13",
+    "ncbiId": "4322",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628011217,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 529,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP14",
+    "aliases": [
+      "MMP-14",
+      "MMP-X1",
+      "MT-MMP",
+      "MT-MMP+1",
+      "MT1-MMP",
+      "MT1MMP",
+      "MTMMP1",
+      "WNCHRS"
+    ],
+    "diseases": {
+      "431": {
+        "icd_id": "M89.5",
+        "name": "Winchester syndrome"
+      }
+    },
+    "name": "matrix metallopeptidase 14",
+    "ncbiId": "4323",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 33,
+        "name": "hemopoiesis"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628169585,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence",
+      "15": "Gene activity modulation decreases mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 531,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP16",
+    "aliases": [
+      "C8orf57",
+      "MMP-X2",
+      "MT-MMP2",
+      "MT-MMP3",
+      "MT3-MMP"
+    ],
+    "diseases": [
+
+    ],
+    "name": "matrix metallopeptidase 16",
+    "ncbiId": "4325",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628171259,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 532,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP17",
+    "aliases": [
+      "MMP-17",
+      "MT4-MMP",
+      "MT4MMP",
+      "MTMMP4"
+    ],
+    "diseases": [
+
+    ],
+    "name": "matrix metallopeptidase 17",
+    "ncbiId": "4326",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628171253,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 1251,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "PRR5L",
+    "aliases": [
+      "PROTOR2"
+    ],
+    "diseases": [
+
+    ],
+    "name": "proline rich 5 like",
+    "ncbiId": "79899",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628237715,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 1252,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "RPTOR",
+    "aliases": [
+      "KOG1",
+      "Mip1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "regulatory associated protein of MTOR complex 1",
+    "ncbiId": "57521",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628185601,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 1268,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "AGER",
+    "aliases": [
+      "RAGE",
+      "SCARJ1",
+      "sRAGE"
+    ],
+    "diseases": [
+
+    ],
+    "name": "advanced glycosylation end-product specific receptor",
+    "ncbiId": "177",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628683696,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration",
+      "18": "Change in gene expression in senescent cell culture"
+    }
+  },
+  {
+    "id": 1271,
+    "origin": {
+      "id": 24,
+      "phylum": "",
+      "age": "",
+      "order": 24
+    },
+    "homologueTaxon": "",
+    "symbol": "TMPRSS2",
+    "aliases": [
+      "PRSS10"
+    ],
+    "diseases": [
+
+    ],
+    "name": "transmembrane serine protease 2",
+    "ncbiId": "7113",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 37,
+        "name": "proteolysis"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628687528,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 379,
+    "origin": {
+      "id": 21,
+      "phylum": "Boreoeutheria",
+      "age": "",
+      "order": 21
+    },
+    "homologueTaxon": "",
+    "symbol": "LAIR1",
+    "aliases": [
+      "CD305",
+      "LAIR-1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "leukocyte associated immunoglobulin like receptor 1",
+    "ncbiId": "3903",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627835858,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 261,
+    "origin": {
+      "id": 5,
+      "phylum": "Mammalia",
+      "age": "190",
+      "order": 18
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "CETP",
+    "aliases": [
+      "BPIFF",
+      "HDLCQ10"
+    ],
+    "diseases": {
+      "280": {
+        "icd_id": "E78.4",
+        "name": "Hyperalphalipoproteinemia 1"
+      }
+    },
+    "name": "cholesteryl ester transfer protein, plasma",
+    "ncbiId": "1071",
+    "uniprot": "CETP_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627831190,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype"
+    }
+  },
+  {
+    "id": 350,
+    "origin": {
+      "id": 5,
+      "phylum": "Mammalia",
+      "age": "190",
+      "order": 18
+    },
+    "homologueTaxon": "",
+    "symbol": "SERTAD3",
+    "aliases": [
+      "RBT1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "SERTA domain containing 3",
+    "ncbiId": "29946",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627834339,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 357,
+    "origin": {
+      "id": 5,
+      "phylum": "Mammalia",
+      "age": "190",
+      "order": 18
+    },
+    "homologueTaxon": "",
+    "symbol": "BEX3",
+    "aliases": [
+      "Bex",
+      "DXS6984E",
+      "HGR74",
+      "NADE",
+      "NGFRAP1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "brain expressed X-linked 3",
+    "ncbiId": "27018",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627834830,
+    "commentCause": {
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 464,
+    "origin": {
+      "id": 5,
+      "phylum": "Mammalia",
+      "age": "190",
+      "order": 18
+    },
+    "homologueTaxon": "",
+    "symbol": "AHSP",
+    "aliases": [
+      "EDRF",
+      "ERAF"
+    ],
+    "diseases": [
+
+    ],
+    "name": "alpha hemoglobin stabilizing protein",
+    "ncbiId": "51327",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 33,
+        "name": "hemopoiesis"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627990893,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 421,
+    "origin": {
+      "id": 17,
+      "phylum": "Tetrapoda",
+      "age": "350",
+      "order": 16
+    },
+    "homologueTaxon": "",
+    "symbol": "COL3A1",
+    "aliases": [
+      "EDS4A",
+      "EDSVASC",
+      "PMGEDSV"
+    ],
+    "diseases": {
+      "356": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, hypermobility type"
+      },
+      "357": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, type iv, autosomal dominant"
+      },
+      "358": {
+        "icd_id": "Q87.4",
+        "name": "Marfan syndrome"
+      }
+    },
+    "name": "collagen type III alpha 1 chain",
+    "ncbiId": "1281",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628004865,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "15": "Gene activity modulation decreases mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 27,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "Amniota",
+    "symbol": "IL7R",
+    "aliases": [
+      "CD127",
+      "CDW127",
+      "IL-7R-alpha",
+      "IL7RA",
+      "ILRA"
+    ],
+    "diseases": {
+      "60": {
+        "icd_id": "D81.2",
+        "name": "Severe combined immunodeficiency, autosomal recessive, t cell-negative, b cell-positive, nk cell-positive"
+      }
+    },
+    "name": "interleukin 7 receptor",
+    "ncbiId": "3575",
+    "uniprot": "IL7RA_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627820344,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 46,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "Boreoeutheria",
+    "symbol": "IL2",
+    "aliases": [
+      "IL-2",
+      "TCGF",
+      "lymphokine"
+    ],
+    "diseases": [
+
+    ],
+    "name": "interleukin 2",
+    "ncbiId": "3558",
+    "uniprot": "IL2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627975124,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 166,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "Boreoeutheria",
+    "symbol": "IL7",
+    "aliases": [
+      "IL-7"
+    ],
+    "diseases": [
+
+    ],
+    "name": "interleukin 7",
+    "ncbiId": "3574",
+    "uniprot": "IL7_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627829293,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 216,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "Tetrapoda",
+    "symbol": "LEP",
+    "aliases": [
+      "LEPD",
+      "OB",
+      "OBS"
+    ],
+    "diseases": {
+      "240": {
+        "icd_id": "E66.8",
+        "name": "Leptin deficiency or dysfunction"
+      }
+    },
+    "name": "leptin",
+    "ncbiId": "3952",
+    "uniprot": "LEP_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628007842,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 217,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "LEPR",
+    "aliases": [
+      "CD295",
+      "LEP-R",
+      "LEPRD",
+      "OB-R",
+      "OBR"
+    ],
+    "diseases": {
+      "241": {
+        "icd_id": "E66.8",
+        "name": "Leptin receptor deficiency"
+      }
+    },
+    "name": "leptin receptor",
+    "ncbiId": "3953",
+    "uniprot": "LEPR_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627987298,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 329,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "",
+    "symbol": "IFNG",
+    "aliases": [
+      "IFG",
+      "IFI",
+      "IMD69"
+    ],
+    "diseases": {
+      "89": {
+        "icd_id": "D61.0",
+        "name": "Aplastic anemia"
+      },
+      "306": {
+        "icd_id": "A15",
+        "name": "Mycobacterium tuberculosis, susceptibility to"
+      },
+      "307": {
+        "icd_id": "Q85.1",
+        "name": "Tuberous sclerosis"
+      }
+    },
+    "name": "interferon gamma",
+    "ncbiId": "3458",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628008917,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 331,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "",
+    "symbol": "IL15",
+    "aliases": [
+      "IL-15"
+    ],
+    "diseases": [
+
+    ],
+    "name": "interleukin 15",
+    "ncbiId": "3600",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627832944,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 332,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "",
+    "symbol": "IL15RA",
+    "aliases": [
+      "CD215"
+    ],
+    "diseases": [
+
+    ],
+    "name": "interleukin 15 receptor subunit alpha",
+    "ncbiId": "3601",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627833097,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 333,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "",
+    "symbol": "GPR17",
+    "aliases": [
+
+    ],
+    "diseases": [
+
+    ],
+    "name": "G protein-coupled receptor 17",
+    "ncbiId": "2840",
+    "uniprot": "GPR17_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627833197,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 337,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "",
+    "symbol": "ADIPOQ",
+    "aliases": [
+      "ACDC",
+      "ACRP30",
+      "ADIPQTL1",
+      "ADPN",
+      "APM-1",
+      "APM1",
+      "GBP28"
+    ],
+    "diseases": [
+
+    ],
+    "name": "adiponectin, C1Q and collagen domain containing",
+    "ncbiId": "9370",
+    "uniprot": "ADIPO_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628010554,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 380,
+    "origin": {
+      "id": 4,
+      "phylum": "Euteleostomi",
+      "age": "420",
+      "order": 13
+    },
+    "homologueTaxon": "",
+    "symbol": "DAG1",
+    "aliases": [
+      "156DAG",
+      "A3a",
+      "AGRNR",
+      "DAG",
+      "LGMDR16",
+      "MDDGA9",
+      "MDDGC7",
+      "MDDGC9"
+    ],
+    "diseases": {
+      "340": {
+        "icd_id": "G71.0",
+        "name": "Muscular dystrophy, limb-girdle, autosomal recessive"
+      },
+      "341": {
+        "icd_id": "G71.0",
+        "name": "Muscular dystrophy-dystroglycanopathy, type a"
+      }
+    },
+    "name": "dystroglycan 1",
+    "ncbiId": "1605",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627836016,
+    "commentCause": {
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 362,
+    "origin": {
+      "id": 14,
+      "phylum": "Gnathostomata",
+      "age": "440",
+      "order": 11
+    },
+    "homologueTaxon": "",
+    "symbol": "DLK2",
+    "aliases": [
+      "DLK-2",
+      "EGFL9"
+    ],
+    "diseases": [
+
+    ],
+    "name": "delta like non-canonical Notch ligand 2",
+    "ncbiId": "65989",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 9,
+        "name": "calcium homeostasis"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628006472,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 6,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "TP53",
+    "aliases": [
+      "BCC7",
+      "BMFS5",
+      "LFS1",
+      "P53",
+      "TRP53"
+    ],
+    "diseases": {
+      "6": {
+        "icd_id": "C97",
+        "name": "Li-fraumeni syndrome"
+      },
+      "7": {
+        "icd_id": "C22.2",
+        "name": "Hepatocellular carcinoma"
+      },
+      "8": {
+        "icd_id": "D33.0",
+        "name": "Papilloma of choroid plexus"
+      },
+      "9": {
+        "icd_id": "C44",
+        "name": "Basal cell carcinoma, susceptibility to, 7"
+      },
+      "10": {
+        "icd_id": "C41.9",
+        "name": "Osteogenic sarcoma"
+      },
+      "11": {
+        "icd_id": "C50.0",
+        "name": "Breast cancer"
+      },
+      "12": {
+        "icd_id": "C25",
+        "name": "Pancreatic cancer"
+      },
+      "13": {
+        "icd_id": "C74.0",
+        "name": "Adrenocortical carcinoma, hereditary"
+      },
+      "14": {
+        "icd_id": "C71",
+        "name": "Glioma"
+      },
+      "15": {
+        "icd_id": "C11.0",
+        "name": "Nasopharyngeal carcinoma"
+      },
+      "17": {
+        "icd_id": "C15-C26",
+        "name": "Colorectal cancer"
+      }
+    },
+    "name": "tumor protein p53",
+    "ncbiId": "7157",
+    "uniprot": "P53_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 15,
+        "name": "epigenetic changes"
+      },
+      {
+        "id": 16,
+        "name": "building and protection of telomeres"
+      },
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 20,
+        "name": "nucleus structure"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627981888,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 35,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Bilateria",
+    "symbol": "AKT1",
+    "aliases": [
+      "AKT",
+      "PKB",
+      "PKB-ALPHA",
+      "PRKBA",
+      "RAC",
+      "RAC-ALPHA"
+    ],
+    "diseases": {
+      "11": {
+        "icd_id": "C50.0",
+        "name": "Breast cancer"
+      },
+      "17": {
+        "icd_id": "C15-C26",
+        "name": "Colorectal cancer"
+      },
+      "70": {
+        "icd_id": "Q87.3",
+        "name": "Proteus syndrome"
+      },
+      "71": {
+        "icd_id": "Q87.8",
+        "name": "Cowden disease"
+      }
+    },
+    "name": "v-akt murine thymoma viral oncogene homolog 1",
+    "ncbiId": "207",
+    "uniprot": "AKT1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1629041070,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "16": "Gene activity modulation decreases non-mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 102,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Boreoeutheria",
+    "symbol": "APOC3",
+    "aliases": [
+      "APOCIII"
+    ],
+    "diseases": {
+      "149": {
+        "icd_id": "Q04.3",
+        "name": "Lissencephaly"
+      }
+    },
+    "name": "apolipoprotein C-III",
+    "ncbiId": "345",
+    "uniprot": "APOC3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627823298,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype"
+    }
+  },
+  {
+    "id": 137,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Tetrapoda",
+    "symbol": "APOE",
+    "aliases": [
+      "AD2",
+      "APO-E",
+      "ApoE4",
+      "LDLCQ5",
+      "LPG"
+    ],
+    "diseases": {
+      "180": {
+        "icd_id": "D76.3",
+        "name": "Sea-blue histiocyte disease"
+      },
+      "182": {
+        "icd_id": "G30.0",
+        "name": "Alzheimer disease 2"
+      },
+      "183": {
+        "icd_id": "N07.8",
+        "name": "Lipoprotein glomerulopathy"
+      }
+    },
+    "name": "apolipoprotein E",
+    "ncbiId": "348",
+    "uniprot": "APOE_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628177859,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype"
+    }
+  },
+  {
+    "id": 143,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Amniota",
+    "symbol": "IL6",
+    "aliases": [
+      "BSF-2",
+      "BSF2",
+      "CDF",
+      "HGF",
+      "HSF",
+      "IFN-beta-2",
+      "IFNB2",
+      "IL-6"
+    ],
+    "diseases": {
+      "185": {
+        "icd_id": "D47.7",
+        "name": "Kaposi sarcoma, susceptibility to"
+      },
+      "186": {
+        "icd_id": "M08.2",
+        "name": "Rheumatoid arthritis, systemic juvenile"
+      },
+      "187": {
+        "icd_id": "Q28.2",
+        "name": "Arteriovenous malformations of the brain"
+      }
+    },
+    "name": "interleukin 6",
+    "ncbiId": "3569",
+    "uniprot": "IL6_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 18,
+        "name": "translation regulation"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627825258,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 190,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "BDNF",
+    "aliases": [
+      "ANON2",
+      "BULN2"
+    ],
+    "diseases": {
+      "105": {
+        "icd_id": "G47.3",
+        "name": "Central hypoventilation syndrome, congenital"
+      }
+    },
+    "name": "brain-derived neurotrophic factor",
+    "ncbiId": "627",
+    "uniprot": "BDNF_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628010040,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 219,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "CLU",
+    "aliases": [
+      "AAG4",
+      "APO-J",
+      "APOJ",
+      "CLI",
+      "CLU1",
+      "CLU2",
+      "KUB1",
+      "NA1/NA2",
+      "SGP-2",
+      "SGP2",
+      "SP-40",
+      "TRPM-2",
+      "TRPM2"
+    ],
+    "diseases": [
+
+    ],
+    "name": "clusterin",
+    "ncbiId": "1191",
+    "uniprot": "CLUS_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627987584,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 229,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Catarrhini",
+    "symbol": "ELN",
+    "aliases": [
+      "ADCL1",
+      "SVAS",
+      "WBS",
+      "WS"
+    ],
+    "diseases": {
+      "76": {
+        "icd_id": "Q25.3",
+        "name": "Supravalvular aortic stenosis"
+      },
+      "257": {
+        "icd_id": "Q82.8",
+        "name": "Cutis laxa, autosomal dominant 1"
+      }
+    },
+    "name": "elastin",
+    "ncbiId": "2006",
+    "uniprot": "ELN_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627830713,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 280,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "CNR1",
+    "aliases": [
+      "CANN6",
+      "CB-R",
+      "CB1",
+      "CB1A",
+      "CB1K5",
+      "CB1R",
+      "CNR"
+    ],
+    "diseases": [
+
+    ],
+    "name": "cannabinoid receptor 1 (brain)",
+    "ncbiId": "1268",
+    "uniprot": "CNR1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 58,
+        "name": "cognitive function"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627831797,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 285,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "C1QA",
+    "aliases": [
+
+    ],
+    "diseases": {
+      "292": {
+        "icd_id": "D84.1",
+        "name": "C1q deficiency"
+      }
+    },
+    "name": "complement component 1, q subcomponent, A chain",
+    "ncbiId": "712",
+    "uniprot": "C1QA_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627831973,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 302,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "Boreoeutheria",
+    "symbol": "CTF1",
+    "aliases": [
+      "CT-1",
+      "CT1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "cardiotrophin 1",
+    "ncbiId": "1489",
+    "uniprot": "CTF1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628690428,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 311,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "ALB",
+    "aliases": [
+      "FDAHT",
+      "HSA",
+      "PRO0883",
+      "PRO0903",
+      "PRO1341"
+    ],
+    "diseases": {
+      "300": {
+        "icd_id": "R77.0",
+        "name": "Analbuminemia"
+      },
+      "301": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, type vii, autosomal dominant"
+      }
+    },
+    "name": "albumin",
+    "ncbiId": "213",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627989664,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 326,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "IFNAR1",
+    "aliases": [
+      "AVP",
+      "IFN-alpha-REC",
+      "IFNAR",
+      "IFNBR",
+      "IFRC"
+    ],
+    "diseases": [
+
+    ],
+    "name": "interferon alpha and beta receptor subunit 1",
+    "ncbiId": "3454",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627832721,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 351,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "SCN3A",
+    "aliases": [
+      "DEE62",
+      "EIEE62",
+      "FFEVF4",
+      "NAC3",
+      "Nav1.3"
+    ],
+    "diseases": [
+
+    ],
+    "name": "sodium voltage-gated channel alpha subunit 3",
+    "ncbiId": "6328",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627560922,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 356,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "C1QB",
+    "aliases": [
+
+    ],
+    "diseases": {
+      "292": {
+        "icd_id": "D84.1",
+        "name": "C1q deficiency"
+      }
+    },
+    "name": "complement C1q B chain",
+    "ncbiId": "713",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627834743,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 365,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "BCL6",
+    "aliases": [
+      "BCL5",
+      "BCL6A",
+      "LAZ3",
+      "ZBTB27",
+      "ZNF51"
+    ],
+    "diseases": [
+
+    ],
+    "name": "BCL6 transcription repressor",
+    "ncbiId": "604",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627835283,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 375,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "DAPP1",
+    "aliases": [
+      "BAM32"
+    ],
+    "diseases": [
+
+    ],
+    "name": "dual adaptor of phosphotyrosine and 3-phosphoinositides 1",
+    "ncbiId": "27071",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627990434,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 420,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "COL1A2",
+    "aliases": [
+      "EDSARTH2",
+      "EDSCV",
+      "OI4"
+    ],
+    "diseases": {
+      "301": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, type vii, autosomal dominant"
+      },
+      "354": {
+        "icd_id": "Q78.0",
+        "name": "Osteogenesis imperfecta"
+      },
+      "355": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, autosomal recessive, cardiac valvular form"
+      }
+    },
+    "name": "collagen type I alpha 2 chain",
+    "ncbiId": "1278",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628246626,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 447,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "APOO",
+    "aliases": [
+      "FAM121B",
+      "MIC26",
+      "MICOS26",
+      "Mic23",
+      "My025"
+    ],
+    "diseases": [
+
+    ],
+    "name": "apolipoprotein O",
+    "ncbiId": "79135",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628177824,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 450,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "CXCL8",
+    "aliases": [
+      "GCP-1",
+      "GCP1",
+      "IL8",
+      "LECT",
+      "LUCT",
+      "LYNAP",
+      "MDNCF",
+      "MONAP",
+      "NAF",
+      "NAP-1",
+      "NAP1",
+      "SCYB8"
+    ],
+    "diseases": [
+
+    ],
+    "name": "C-X-C motif chemokine ligand 8",
+    "ncbiId": "3576",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628842356,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 460,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "SLC19A1",
+    "aliases": [
+      "CHMD",
+      "FOLT",
+      "IFC-1",
+      "IFC1",
+      "MEGAF",
+      "REFC",
+      "RFC",
+      "RFC1",
+      "RFT-1",
+      "hRFC",
+      "hSLC19A1"
+    ],
+    "diseases": {
+      "210": {
+        "icd_id": "C26.9",
+        "name": "Gastrointestinal stromal tumor"
+      }
+    },
+    "name": "solute carrier family 19 member 1",
+    "ncbiId": "6573",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627900572,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "16": "Gene activity modulation decreases non-mammalian lifespan"
+    }
+  },
+  {
+    "id": 461,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "HBA1",
+    "aliases": [
+      "ECYT7",
+      "HBA-T3",
+      "HBH",
+      "METHBA"
+    ],
+    "diseases": {
+      "375": {
+        "icd_id": "D56.0",
+        "name": "Hemoglobin h disease"
+      },
+      "376": {
+        "icd_id": "D56.0",
+        "name": "Alpha-thalassemia"
+      }
+    },
+    "name": "hemoglobin subunit alpha 1",
+    "ncbiId": "3039",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627900758,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 462,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "HBA2",
+    "aliases": [
+      "ECYT7",
+      "HBA-T2",
+      "HBH"
+    ],
+    "diseases": {
+      "375": {
+        "icd_id": "D56.0",
+        "name": "Hemoglobin h disease"
+      },
+      "376": {
+        "icd_id": "D56.0",
+        "name": "Alpha-thalassemia"
+      }
+    },
+    "name": "hemoglobin subunit alpha 2",
+    "ncbiId": "3040",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627900881,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 463,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "HBB",
+    "aliases": [
+      "CD113t-C",
+      "ECYT6",
+      "beta-globin"
+    ],
+    "diseases": {
+      "136": {
+        "icd_id": "B50.0",
+        "name": "Malaria, susceptibility to"
+      },
+      "378": {
+        "icd_id": "D56.1",
+        "name": "Beta-thalassemia, dominant inclusion body type"
+      },
+      "379": {
+        "icd_id": "D57.0",
+        "name": "Sickle cell anemia"
+      },
+      "380": {
+        "icd_id": "D56.4",
+        "name": "Fetal hemoglobin quantitative trait locus 1"
+      },
+      "381": {
+        "icd_id": "D56.1",
+        "name": "Beta-thalassemia"
+      }
+    },
+    "name": "hemoglobin subunit beta",
+    "ncbiId": "3043",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627901016,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 471,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "CYGB",
+    "aliases": [
+      "HGB",
+      "STAP"
+    ],
+    "diseases": {
+      "393": {
+        "icd_id": "H35.5",
+        "name": "Retinitis pigmentosa"
+      }
+    },
+    "name": "cytoglobin",
+    "ncbiId": "114757",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628842236,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 478,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "TGM2",
+    "aliases": [
+      "G(h)",
+      "TG(C)",
+      "TGC",
+      "hTG2",
+      "tTG"
+    ],
+    "diseases": [
+
+    ],
+    "name": "transglutaminase 2",
+    "ncbiId": "7052",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628008407,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 486,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP1",
+    "aliases": [
+      "CLG",
+      "CLGN"
+    ],
+    "diseases": {
+      "412": {
+        "icd_id": "Q81.2",
+        "name": "Epidermolysis bullosa dystrophica, autosomal recessive"
+      }
+    },
+    "name": "matrix metallopeptidase 1",
+    "ncbiId": "4312",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628856752,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 487,
+    "origin": {
+      "id": 9,
+      "phylum": "Vertebrata",
+      "age": "490",
+      "order": 10
+    },
+    "homologueTaxon": "",
+    "symbol": "MMP3",
+    "aliases": [
+      "CHDS6",
+      "MMP-3",
+      "SL-1",
+      "STMY",
+      "STMY1",
+      "STR1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "matrix metallopeptidase 3",
+    "ncbiId": "4314",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627992306,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence",
+      "18": "Change in gene expression in senescent cell culture"
+    }
+  },
+  {
+    "id": 437,
+    "origin": {
+      "id": 13,
+      "phylum": "Craniata",
+      "age": "",
+      "order": 9
+    },
+    "homologueTaxon": "",
+    "symbol": "MZF1",
+    "aliases": [
+      "MZF-1",
+      "MZF1B",
+      "ZFP98",
+      "ZNF42",
+      "ZSCAN6"
+    ],
+    "diseases": [
+
+    ],
+    "name": "myeloid zinc finger 1",
+    "ncbiId": "7593",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628185816,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 263,
+    "origin": {
+      "id": 1,
+      "phylum": "Chordata",
+      "age": "580",
+      "order": 8
+    },
+    "homologueTaxon": "Tetrapoda",
+    "symbol": "AGTR1",
+    "aliases": [
+      "AG2S",
+      "AGTR1B",
+      "AT1",
+      "AT1AR",
+      "AT1B",
+      "AT1BR",
+      "AT1R",
+      "AT2R1",
+      "HAT1R"
+    ],
+    "diseases": {
+      "283": {
+        "icd_id": "Q63.8",
+        "name": "Renal tubular dysgenesis"
+      }
+    },
+    "name": "angiotensin II receptor, type 1",
+    "ncbiId": "185",
+    "uniprot": "AGTR1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 63,
+        "name": "renin-angiotensin-aldosterone system"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      },
+      {
+        "id": 9,
+        "name": "calcium homeostasis"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628003659,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 328,
+    "origin": {
+      "id": 1,
+      "phylum": "Chordata",
+      "age": "580",
+      "order": 8
+    },
+    "homologueTaxon": "",
+    "symbol": "CASP1",
+    "aliases": [
+      "ICE",
+      "IL1BC",
+      "P45"
+    ],
+    "diseases": [
+
+    ],
+    "name": "caspase 1",
+    "ncbiId": "834",
+    "uniprot": "",
+    "functionalClusters": [
+
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627832792,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 336,
+    "origin": {
+      "id": 1,
+      "phylum": "Chordata",
+      "age": "580",
+      "order": 8
+    },
+    "homologueTaxon": "",
+    "symbol": "COL2A1",
+    "aliases": [
+      "ANFH",
+      "AOM",
+      "COL11A3",
+      "SEDC",
+      "STL1"
+    ],
+    "diseases": {
+      "313": {
+        "icd_id": "Q77.7",
+        "name": "Spondyloepimetaphyseal dysplasia, strudwick type"
+      },
+      "314": {
+        "icd_id": "Q77.7",
+        "name": "Spondyloepiphyseal dysplasia congenita"
+      },
+      "315": {
+        "icd_id": "Q77.7",
+        "name": "Otospondylomegaepiphyseal dysplasia"
+      },
+      "316": {
+        "icd_id": "M91.1",
+        "name": "Legg-calve-perthes disease"
+      },
+      "317": {
+        "icd_id": "M87.8",
+        "name": "Avascular necrosis of femoral head, primary"
+      },
+      "318": {
+        "icd_id": "Q77.7",
+        "name": "Osteoarthritis with mild chondrodysplasia"
+      },
+      "319": {
+        "icd_id": "Q77.7",
+        "name": "Kniest dysplasia"
+      },
+      "320": {
+        "icd_id": "Q77.3",
+        "name": "Epiphyseal dysplasia, multiple, with myopia and conductive deafness"
+      },
+      "321": {
+        "icd_id": "Q77.7",
+        "name": "Czech dysplasia"
+      },
+      "322": {
+        "icd_id": "Q87.0",
+        "name": "Stickler syndrome"
+      },
+      "323": {
+        "icd_id": "Q77.0",
+        "name": "Achondrogenesis"
+      },
+      "324": {
+        "icd_id": "Q77.8",
+        "name": "Platyspondylic lethal skeletal dysplasia, torrance type"
+      },
+      "325": {
+        "icd_id": "Q77.7",
+        "name": "Spondyloperipheral dysplasia"
+      },
+      "326": {
+        "icd_id": "Q77.7",
+        "name": "Spondyloepiphyseal dysplasia, stanescu type"
+      }
+    },
+    "name": "collagen type II alpha 1 chain",
+    "ncbiId": "1280",
+    "uniprot": "CO2A1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627833375,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 209,
+    "origin": {
+      "id": 12,
+      "phylum": "Deuterostomia",
+      "age": "650–700",
+      "order": 7
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "MDM2",
+    "aliases": [
+      "ACTFS",
+      "HDMX",
+      "LSKB",
+      "hdm2"
+    ],
+    "diseases": [
+
+    ],
+    "name": "MDM2 proto-oncogene, E3 ubiquitin protein ligase",
+    "ncbiId": "4193",
+    "uniprot": "MDM2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 52,
+        "name": "of fat/muscle mass ratio"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628157112,
+    "commentCause": {
+      "4": "Association of the gene with accelerated aging in humans",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 338,
+    "origin": {
+      "id": 12,
+      "phylum": "Deuterostomia",
+      "age": "650–700",
+      "order": 7
+    },
+    "homologueTaxon": "",
+    "symbol": "NLRP3",
+    "aliases": [
+      "AGTAVPRL",
+      "AII",
+      "AVP",
+      "C1orf7",
+      "CIAS1",
+      "CLR1.1",
+      "DFNA34",
+      "FCAS",
+      "FCAS1",
+      "FCU",
+      "KEFH",
+      "MWS",
+      "NALP3",
+      "PYPAF1"
+    ],
+    "diseases": {
+      "110": {
+        "icd_id": "L50.2",
+        "name": "Familial cold autoinflammatory syndrome"
+      },
+      "328": {
+        "icd_id": "E85.0",
+        "name": "Muckle-wells syndrome"
+      },
+      "329": {
+        "icd_id": "E85.0",
+        "name": "Cinca syndrome"
+      }
+    },
+    "name": "NLR family pyrin domain containing 3",
+    "ncbiId": "114548",
+    "uniprot": "NLRP3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627833487,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 340,
+    "origin": {
+      "id": 11,
+      "phylum": "Bilateria",
+      "age": "700–800",
+      "order": 6
+    },
+    "homologueTaxon": "",
+    "symbol": "B3GAT1",
+    "aliases": [
+      "CD57",
+      "GLCATP",
+      "GLCUATP",
+      "HNK1",
+      "LEU7",
+      "NK-1",
+      "NK1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "beta-1,3-glucuronyltransferase 1",
+    "ncbiId": "27087",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627990393,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 359,
+    "origin": {
+      "id": 11,
+      "phylum": "Bilateria",
+      "age": "700–800",
+      "order": 6
+    },
+    "homologueTaxon": "",
+    "symbol": "NIPSNAP1",
+    "aliases": [
+
+    ],
+    "diseases": [
+
+    ],
+    "name": "nipsnap homolog 1",
+    "ncbiId": "8508",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627834960,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 360,
+    "origin": {
+      "id": 11,
+      "phylum": "Bilateria",
+      "age": "700–800",
+      "order": 6
+    },
+    "homologueTaxon": "",
+    "symbol": "ZFAND2A",
+    "aliases": [
+      "AIRAP"
+    ],
+    "diseases": [
+
+    ],
+    "name": "zinc finger AN1-type containing 2A",
+    "ncbiId": "90637",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 4,
+        "name": "stress response"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627835066,
+    "commentCause": {
+      "16": "Gene activity modulation decreases non-mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 361,
+    "origin": {
+      "id": 11,
+      "phylum": "Bilateria",
+      "age": "700–800",
+      "order": 6
+    },
+    "homologueTaxon": "",
+    "symbol": "ELMO1",
+    "aliases": [
+      "CED-12",
+      "CED12",
+      "ELMO-1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "engulfment and cell motility 1",
+    "ncbiId": "9844",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627835138,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 376,
+    "origin": {
+      "id": 11,
+      "phylum": "Bilateria",
+      "age": "700–800",
+      "order": 6
+    },
+    "homologueTaxon": "",
+    "symbol": "CUEDC2",
+    "aliases": [
+      "C10orf66",
+      "bA18I14.5"
+    ],
+    "diseases": [
+
+    ],
+    "name": "CUE domain containing 2",
+    "ncbiId": "79004",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627835624,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 392,
+    "origin": {
+      "id": 11,
+      "phylum": "Bilateria",
+      "age": "700–800",
+      "order": 6
+    },
+    "homologueTaxon": "",
+    "symbol": "ANK2",
+    "aliases": [
+      "ANK-2",
+      "CFAP87",
+      "FAP87",
+      "LQT4",
+      "brank-2"
+    ],
+    "diseases": {
+      "39": {
+        "icd_id": "I47.2",
+        "name": "Ventricular tachycardia, catecholaminergic polymorphic"
+      },
+      "335": {
+        "icd_id": "I45.8",
+        "name": "Long qt syndrome"
+      }
+    },
+    "name": "ankyrin 2",
+    "ncbiId": "287",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 9,
+        "name": "calcium homeostasis"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628006612,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 14,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Bilateria",
+    "symbol": "LMNA",
+    "aliases": [
+      "CDCD1",
+      "CDDC",
+      "CMD1A",
+      "CMT2B1",
+      "EMD2",
+      "FPL",
+      "FPLD",
+      "FPLD2",
+      "HGPS",
+      "IDC",
+      "LDP1",
+      "LFP",
+      "LGMD1B",
+      "LMN1",
+      "LMNC",
+      "LMNL1",
+      "MADA",
+      "PRO1"
+    ],
+    "diseases": {
+      "33": {
+        "icd_id": "I42.0",
+        "name": "Dilated cardiomyopathy"
+      },
+      "34": {
+        "icd_id": "G60.0",
+        "name": "Charcot-marie-tooth disease"
+      },
+      "35": {
+        "icd_id": "G71.0",
+        "name": "Muscular dystrophy, limb-girdle, autosomal dominant"
+      },
+      "36": {
+        "icd_id": "I42.0",
+        "name": "Cardiomyopathy, dilated, with hypergonadotropic hypogonadism"
+      },
+      "37": {
+        "icd_id": "Q87.5",
+        "name": "Mandibuloacral dysplasia with lipodystrophy"
+      },
+      "38": {
+        "icd_id": "Q87.2",
+        "name": "Heart-hand syndrome, slovenian type"
+      },
+      "39": {
+        "icd_id": "I47.2",
+        "name": "Ventricular tachycardia, catecholaminergic polymorphic"
+      },
+      "40": {
+        "icd_id": "E34.8",
+        "name": "Progeria"
+      },
+      "41": {
+        "icd_id": "G71.2",
+        "name": "Muscular dystrophy, congenital, lmna-related"
+      },
+      "42": {
+        "icd_id": "Q82.8",
+        "name": "Restrictive dermopathy, lethal"
+      },
+      "43": {
+        "icd_id": "E88.1",
+        "name": "Lipodystrophy, familial partial"
+      },
+      "44": {
+        "icd_id": "G71.0",
+        "name": "Emery-dreifuss muscular dystrophy"
+      }
+    },
+    "name": "lamin A/C",
+    "ncbiId": "4000",
+    "uniprot": "LMNA_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 16,
+        "name": "building and protection of telomeres"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 19,
+        "name": "senescence"
+      },
+      {
+        "id": 20,
+        "name": "nucleus structure"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627819953,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "4": "Association of the gene with accelerated aging in humans",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence",
+      "15": "Gene activity modulation decreases mammalian lifespan"
+    }
+  },
+  {
+    "id": 15,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Bilateria",
+    "symbol": "IGF1R",
+    "aliases": [
+      "CD221",
+      "IGFIR",
+      "IGFR",
+      "JTK13"
+    ],
+    "diseases": {
+      "45": {
+        "icd_id": "E34.3",
+        "name": "Insulin-like growth factor i, resistance to"
+      }
+    },
+    "name": "insulin-like growth factor 1 receptor",
+    "ncbiId": "3480",
+    "uniprot": "IGF1R_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628007127,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 17,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "KL",
+    "aliases": [
+      "HFTC3"
+    ],
+    "diseases": {
+      "46": {
+        "icd_id": "M11.2",
+        "name": "Tumoral calcinosis, hyperphosphatemic, familial"
+      }
+    },
+    "name": "klotho",
+    "ncbiId": "9365",
+    "uniprot": "KLOT_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      },
+      {
+        "id": 9,
+        "name": "calcium homeostasis"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628005889,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 28,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IGF1",
+    "aliases": [
+      "IGF",
+      "IGF-I",
+      "IGFI",
+      "MGF"
+    ],
+    "diseases": {
+      "61": {
+        "icd_id": "E34.3",
+        "name": "Insulin-like growth factor i deficiency"
+      }
+    },
+    "name": "insulin-like growth factor 1",
+    "ncbiId": "3479",
+    "uniprot": "IGF1B_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627998049,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 29,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IGF2",
+    "aliases": [
+      "C11orf43",
+      "GRDF",
+      "IGF-II",
+      "PP9974",
+      "SRS3"
+    ],
+    "diseases": {
+      "62": {
+        "icd_id": "Q87.1",
+        "name": "Growth restriction, severe, with distinctive facies"
+      }
+    },
+    "name": "insulin-like growth factor 2",
+    "ncbiId": "3481",
+    "uniprot": "IGF2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627998174,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 30,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "INS",
+    "aliases": [
+      "IDDM",
+      "IDDM1",
+      "IDDM2",
+      "ILPR",
+      "IRDN",
+      "MODY10",
+      "PNDM4"
+    ],
+    "diseases": {
+      "63": {
+        "icd_id": "P70.2",
+        "name": "Diabetes mellitus, permanent neonatal"
+      },
+      "65": {
+        "icd_id": "E13",
+        "name": "Maturity-onset diabetes of the young, type 10"
+      }
+    },
+    "name": "insulin",
+    "ncbiId": "3630",
+    "uniprot": "INS_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 58,
+        "name": "cognitive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628007149,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "5": "Gene activity modulation increases non-mammalian lifespan"
+    }
+  },
+  {
+    "id": 32,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IRS1",
+    "aliases": [
+      "HIRS-1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "insulin receptor substrate 1",
+    "ncbiId": "3667",
+    "uniprot": "IRS1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628008164,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 34,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IRS2",
+    "aliases": [
+      "IRS-2"
+    ],
+    "diseases": [
+
+    ],
+    "name": "insulin receptor substrate 2",
+    "ncbiId": "8660",
+    "uniprot": "IRS2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628009753,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 40,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "EGFR",
+    "aliases": [
+      "ERBB",
+      "ERBB1",
+      "ERRP",
+      "HER1",
+      "NISBD2",
+      "PIG61",
+      "mENA"
+    ],
+    "diseases": {
+      "80": {
+        "icd_id": "C12",
+        "name": "Squamous cell carcinoma, head and neck"
+      }
+    },
+    "name": "epidermal growth factor receptor",
+    "ncbiId": "1956",
+    "uniprot": "EGFR_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 33,
+        "name": "hemopoiesis"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628531409,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 42,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "INSR",
+    "aliases": [
+      "CD220",
+      "HHF5"
+    ],
+    "diseases": {
+      "84": {
+        "icd_id": "E34.8",
+        "name": "Donohue syndrome"
+      },
+      "85": {
+        "icd_id": "E13",
+        "name": "Pineal hyperplasia, insulin-resistant diabetes mellitus, and somatic abnormalities"
+      },
+      "86": {
+        "icd_id": "E13",
+        "name": "Diabetes mellitus, insulin-resistant, with acanthosis nigricans"
+      },
+      "87": {
+        "icd_id": "E16.1",
+        "name": "Hyperinsulinemia hypoglycemia"
+      }
+    },
+    "name": "insulin receptor",
+    "ncbiId": "3643",
+    "uniprot": "INSR_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 58,
+        "name": "cognitive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628007370,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 73,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IGFBP3",
+    "aliases": [
+      "BP-53",
+      "IBP3"
+    ],
+    "diseases": [
+
+    ],
+    "name": "insulin-like growth factor binding protein 3",
+    "ncbiId": "3486",
+    "uniprot": "IBP3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628007407,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 86,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Tetrapoda",
+    "symbol": "TNF",
+    "aliases": [
+      "DIF",
+      "TNF-alpha",
+      "TNFA",
+      "TNFSF2",
+      "TNLG1F"
+    ],
+    "diseases": {
+      "136": {
+        "icd_id": "B50.0",
+        "name": "Malaria, susceptibility to"
+      }
+    },
+    "name": "tumor necrosis factor",
+    "ncbiId": "7124",
+    "uniprot": "TNFA_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 21,
+        "name": "insulin sensitivity"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 58,
+        "name": "cognitive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628009955,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 98,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "HTT",
+    "aliases": [
+      "HD",
+      "IT15",
+      "LOMARS"
+    ],
+    "diseases": {
+      "147": {
+        "icd_id": "G10",
+        "name": "Huntington disease"
+      }
+    },
+    "name": "huntingtin",
+    "ncbiId": "3064",
+    "uniprot": "HD_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627823225,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 118,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "BAX",
+    "aliases": [
+      "BCL2L4"
+    ],
+    "diseases": {
+      "17": {
+        "icd_id": "C15-C26",
+        "name": "Colorectal cancer"
+      },
+      "90": {
+        "icd_id": "C91.0",
+        "name": "Leukemia, acute lymphoblastic"
+      }
+    },
+    "name": "BCL2-associated X protein",
+    "ncbiId": "581",
+    "uniprot": "BAX_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627824152,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 122,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "FOXO3",
+    "aliases": [
+      "AF6q21",
+      "FKHRL1",
+      "FKHRL1P2",
+      "FOXO2",
+      "FOXO3A"
+    ],
+    "diseases": [
+
+    ],
+    "name": "forkhead box O3",
+    "ncbiId": "2309",
+    "uniprot": "FOXO3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627824210,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 205,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "CTGF",
+    "aliases": [
+      "CTGF",
+      "HCS24",
+      "IGFBP8",
+      "NOV2"
+    ],
+    "diseases": [
+
+    ],
+    "name": "connective tissue growth factor",
+    "ncbiId": "1490",
+    "uniprot": "CTGF_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628003456,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 251,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "CLOCK",
+    "aliases": [
+      "KAT13D",
+      "bHLHe8"
+    ],
+    "diseases": [
+
+    ],
+    "name": "clock circadian regulator",
+    "ncbiId": "9575",
+    "uniprot": "CLOCK_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 57,
+        "name": "eyesight"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627830865,
+    "commentCause": {
+      "10": "Gene regulates aging-related genes",
+      "15": "Gene activity modulation decreases mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 254,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Bilateria",
+    "symbol": "ADCY5",
+    "aliases": [
+      "AC5",
+      "FDFM"
+    ],
+    "diseases": {
+      "274": {
+        "icd_id": "G51.4",
+        "name": "Dyskinesia, familial, with facial myokymia"
+      }
+    },
+    "name": "adenylate cyclase 5",
+    "ncbiId": "111",
+    "uniprot": "ADCY5_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628007922,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 259,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "EFEMP1",
+    "aliases": [
+      "DHRD",
+      "DRAD",
+      "FBLN3",
+      "FBNL",
+      "FIBL-3",
+      "MLVT",
+      "MTLV",
+      "S1-5"
+    ],
+    "diseases": {
+      "277": {
+        "icd_id": "H35.5",
+        "name": "Doyne honeycomb retinal dystrophy"
+      }
+    },
+    "name": "EGF containing fibulin-like extracellular matrix protein 1",
+    "ncbiId": "2202",
+    "uniprot": "FBLN3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 57,
+        "name": "eyesight"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628006083,
+    "commentCause": {
+      "4": "Association of the gene with accelerated aging in humans",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 267,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Bilateria",
+    "symbol": "KCNA3",
+    "aliases": [
+      "HGK5",
+      "HLK3",
+      "HPCN3",
+      "HUKIII",
+      "KV1.3",
+      "MK3",
+      "PCN3"
+    ],
+    "diseases": [
+
+    ],
+    "name": "potassium channel, voltage gated shaker related subfamily A, member 3",
+    "ncbiId": "3738",
+    "uniprot": "KCNA3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627831529,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 277,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IGFBP2",
+    "aliases": [
+      "IBP2",
+      "IGF-BP53"
+    ],
+    "diseases": [
+
+    ],
+    "name": "insulin-like growth factor binding protein 2, 36kDa",
+    "ncbiId": "3485",
+    "uniprot": "C9JMY1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628008017,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 295,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "IKBKB",
+    "aliases": [
+      "IKK-beta",
+      "IKK2",
+      "IKKB",
+      "IMD15",
+      "IMD15A",
+      "IMD15B",
+      "NFKBIKB"
+    ],
+    "diseases": {
+      "294": {
+        "icd_id": "D81.2",
+        "name": "Immunodeficiency 15"
+      }
+    },
+    "name": "inhibitor of kappa light polypeptide gene enhancer in B-cells, kinase beta",
+    "ncbiId": "3551",
+    "uniprot": "IKKB_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 13,
+        "name": "proteostasis"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627989348,
+    "commentCause": {
+      "6": "Gene activity modulation increases mammalian lifespan",
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 309,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "",
+    "symbol": "ACE2",
+    "aliases": [
+      "ACEH"
+    ],
+    "diseases": [
+
+    ],
+    "name": "angiotensin I converting enzyme 2",
+    "ncbiId": "59272",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 63,
+        "name": "renin-angiotensin-aldosterone system"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628004069,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 405,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "",
+    "symbol": "OPN3",
+    "aliases": [
+      "ECPN",
+      "PPP1R116"
+    ],
+    "diseases": [
+
+    ],
+    "name": "opsin 3",
+    "ncbiId": "23596",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627890107,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 454,
+    "origin": {
+      "id": 3,
+      "phylum": "Eumetazoa",
+      "age": "800",
+      "order": 5
+    },
+    "homologueTaxon": "",
+    "symbol": "MTR",
+    "aliases": [
+      "HMAG",
+      "MS",
+      "cblG"
+    ],
+    "diseases": {
+      "210": {
+        "icd_id": "C26.9",
+        "name": "Gastrointestinal stromal tumor"
+      },
+      "382": {
+        "icd_id": "Q05.0",
+        "name": "Neural tube defects, folate-sensitive"
+      },
+      "385": {
+        "icd_id": "E72.1",
+        "name": "Homocystinuria-megaloblastic anemia, cblg complementation type"
+      }
+    },
+    "name": "5-methyltetrahydrofolate-homocysteine methyltransferase",
+    "ncbiId": "4548",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 62,
+        "name": "amino acid metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628004868,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 22,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "STAT3",
+    "aliases": [
+      "ADMIO",
+      "ADMIO1",
+      "APRF",
+      "HIES"
+    ],
+    "diseases": {
+      "53": {
+        "icd_id": "D82.4",
+        "name": "Hyper-ige recurrent infection syndrome, autosomal dominant"
+      },
+      "54": {
+        "icd_id": "M35.8",
+        "name": "Autoimmune disease, multisystem, infantile-onset"
+      }
+    },
+    "name": "signal transducer and activator of transcription 3 (acute-phase response factor)",
+    "ncbiId": "6774",
+    "uniprot": "STAT3_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628245762,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 50,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "FOS",
+    "aliases": [
+      "AP-1",
+      "C-FOS",
+      "p55"
+    ],
+    "diseases": [
+
+    ],
+    "name": "FBJ murine osteosarcoma viral oncogene homolog",
+    "ncbiId": "2353",
+    "uniprot": "FOS_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 15,
+        "name": "epigenetic changes"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 59,
+        "name": "reproductive function"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628690269,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "16": "Gene activity modulation decreases non-mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 91,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "TGFB1",
+    "aliases": [
+      "CED",
+      "DPD1",
+      "IBDIMDE",
+      "LAP",
+      "TGF-beta1",
+      "TGFB",
+      "TGFbeta"
+    ],
+    "diseases": {
+      "139": {
+        "icd_id": "E84.0",
+        "name": "Cystic fibrosis"
+      },
+      "140": {
+        "icd_id": "Q78.3",
+        "name": "Camurati-engelmann disease"
+      }
+    },
+    "name": "transforming growth factor, beta 1",
+    "ncbiId": "7040",
+    "uniprot": "TGFB1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628011841,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 123,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "Euteleostomi",
+    "symbol": "FOXO1",
+    "aliases": [
+      "FKH1",
+      "FKHR",
+      "FOXO1A"
+    ],
+    "diseases": {
+      "165": {
+        "icd_id": "C49.9",
+        "name": "Rhabdomyosarcoma 2"
+      }
+    },
+    "name": "forkhead box O1",
+    "ncbiId": "2308",
+    "uniprot": "FOXO1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628835159,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 330,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "BCL2L1",
+    "aliases": [
+      "BCL-XL/S",
+      "BCL2L",
+      "BCLX",
+      "Bcl-X",
+      "PPP1R52"
+    ],
+    "diseases": [
+
+    ],
+    "name": "BCL2 like 1",
+    "ncbiId": "598",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627832907,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 335,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "TGFBR1",
+    "aliases": [
+      "AAT5",
+      "ACVRLK4",
+      "ALK-5",
+      "ALK5",
+      "ESS1",
+      "LDS1",
+      "LDS1A",
+      "LDS2A",
+      "MSSE",
+      "SKR4",
+      "TBR-i",
+      "TBRI",
+      "TGFR-1",
+      "tbetaR-I"
+    ],
+    "diseases": {
+      "310": {
+        "icd_id": "C44.3",
+        "name": "Multiple self-healing squamous epithelioma, susceptibility to"
+      },
+      "311": {
+        "icd_id": "Q87.4",
+        "name": "Loeys-dietz syndrome"
+      },
+      "312": {
+        "icd_id": "I71.0",
+        "name": "Aortic aneurysm, familial thoracic"
+      }
+    },
+    "name": "transforming growth factor beta receptor 1",
+    "ncbiId": "7046",
+    "uniprot": "TGFR1_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 54,
+        "name": "cholesterol metabolism"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628011932,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 345,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "RALB",
+    "aliases": [
+
+    ],
+    "diseases": [
+
+    ],
+    "name": "RAS like proto-oncogene B",
+    "ncbiId": "5899",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627833659,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes"
+    }
+  },
+  {
+    "id": 347,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "CPNE1",
+    "aliases": [
+      "COPN1",
+      "CPN1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "copine 1",
+    "ncbiId": "8904",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 14,
+        "name": "transport"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628006385,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 354,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "RGS20",
+    "aliases": [
+      "RGSZ1",
+      "ZGAP1",
+      "g(z)GAP",
+      "gz-GAP"
+    ],
+    "diseases": [
+
+    ],
+    "name": "regulator of G protein signaling 20",
+    "ncbiId": "8601",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1627834452,
+    "commentCause": {
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 369,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "ABI2",
+    "aliases": [
+      "ABI-2",
+      "ABI2B",
+      "AIP-1",
+      "AIP1",
+      "AblBP3",
+      "SSH3BP2",
+      "argBP1",
+      "argBPIA",
+      "argBPIB"
+    ],
+    "diseases": [
+
+    ],
+    "name": "abl interactor 2",
+    "ncbiId": "10152",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 12,
+        "name": "cytoskeleton organization"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627835385,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 414,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "SNAI2",
+    "aliases": [
+      "SLUG",
+      "SLUGH",
+      "SLUGH1",
+      "SNAIL2",
+      "WS2D"
+    ],
+    "diseases": {
+      "349": {
+        "icd_id": "E70.3",
+        "name": "Piebald trait"
+      },
+      "350": {
+        "icd_id": "E70.3",
+        "name": "Waardenburg syndrome"
+      }
+    },
+    "name": "snail family transcriptional repressor 2",
+    "ncbiId": "6591",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628842770,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 419,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL1A1",
+    "aliases": [
+      "CAFYD",
+      "EDSARTH1",
+      "EDSC",
+      "OI1",
+      "OI2",
+      "OI3",
+      "OI4"
+    ],
+    "diseases": {
+      "301": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, type vii, autosomal dominant"
+      },
+      "351": {
+        "icd_id": "M89.8",
+        "name": "Caffey disease"
+      },
+      "353": {
+        "icd_id": "Q79.6",
+        "name": "Ehlers-danlos syndrome, classic type"
+      },
+      "354": {
+        "icd_id": "Q78.0",
+        "name": "Osteogenesis imperfecta"
+      }
+    },
+    "name": "collagen type I alpha 1 chain",
+    "ncbiId": "1277",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 53,
+        "name": "carcinogenesis"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628246642,
+    "commentCause": {
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "14": "Other evidence",
+      "15": "Gene activity modulation decreases mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 422,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL4A1",
+    "aliases": [
+      "BSVD",
+      "BSVD1",
+      "COL4A1s",
+      "PADMAL",
+      "RATOR"
+    ],
+    "diseases": {
+      "359": {
+        "icd_id": "I67.8",
+        "name": "Brain small vessel disease with or without ocular anomalies"
+      },
+      "360": {
+        "icd_id": "Q04.6",
+        "name": "Porencephaly"
+      },
+      "362": {
+        "icd_id": "I99",
+        "name": "Angiopathy, hereditary, with nephropathy, aneurysms, and muscle cramps"
+      },
+      "363": {
+        "icd_id": "Q14.1",
+        "name": "Retinal arteries, tortuosity of"
+      },
+      "364": {
+        "icd_id": "Q04.6",
+        "name": "Schizencephaly"
+      }
+    },
+    "name": "collagen type IV alpha 1 chain",
+    "ncbiId": "1282",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 34,
+        "name": "skin health"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628004914,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 423,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL4A2",
+    "aliases": [
+      "BSVD2",
+      "ICH",
+      "POREN2"
+    ],
+    "diseases": {
+      "360": {
+        "icd_id": "Q04.6",
+        "name": "Porencephaly"
+      }
+    },
+    "name": "collagen type IV alpha 2 chain",
+    "ncbiId": "1284",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628247021,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 424,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL4A3",
+    "aliases": [
+      "ATS2",
+      "ATS3"
+    ],
+    "diseases": {
+      "366": {
+        "icd_id": "Q87.8",
+        "name": "Alport syndrome, autosomal recessive"
+      },
+      "367": {
+        "icd_id": "Q87.8",
+        "name": "Alport syndrome, autosomal dominant"
+      }
+    },
+    "name": "collagen type IV alpha 3 chain",
+    "ncbiId": "1285",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628247167,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 425,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL4A4",
+    "aliases": [
+      "ATS2",
+      "BFH",
+      "CA44"
+    ],
+    "diseases": {
+      "366": {
+        "icd_id": "Q87.8",
+        "name": "Alport syndrome, autosomal recessive"
+      }
+    },
+    "name": "collagen type IV alpha 4 chain",
+    "ncbiId": "1286",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628247213,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 426,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL4A5",
+    "aliases": [
+      "ASLN",
+      "ATS",
+      "ATS1",
+      "CA54"
+    ],
+    "diseases": {
+      "368": {
+        "icd_id": "Q87.8",
+        "name": "Alport syndrome, x-linked"
+      }
+    },
+    "name": "collagen type IV alpha 5 chain",
+    "ncbiId": "1287",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628247353,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 428,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "COL4A6",
+    "aliases": [
+      "CXDELq22.3",
+      "DELXq22.3",
+      "DFNX6"
+    ],
+    "diseases": {
+      "176": {
+        "icd_id": "H90.3",
+        "name": "Deafness, x-linked"
+      }
+    },
+    "name": "collagen type IV alpha 6 chain",
+    "ncbiId": "1288",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628247494,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 436,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "CHSY1",
+    "aliases": [
+      "CHSY",
+      "CSS1",
+      "ChSy-1",
+      "TPBS"
+    ],
+    "diseases": {
+      "369": {
+        "icd_id": "Q87.2",
+        "name": "Temtamy preaxial brachydactyly syndrome"
+      }
+    },
+    "name": "chondroitin sulfate synthase 1 ",
+    "ncbiId": "22856",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628185468,
+    "commentCause": {
+      "15": "Gene activity modulation decreases mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 446,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "SNAI1",
+    "aliases": [
+      "SLUGH2",
+      "SNA",
+      "SNAH",
+      "SNAIL",
+      "SNAIL1",
+      "dJ710H13.1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "snail family transcriptional repressor 1",
+    "ncbiId": "6615",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1628842834,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 448,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "SMOC1",
+    "aliases": [
+      "OAS"
+    ],
+    "diseases": {
+      "373": {
+        "icd_id": "Q87.2",
+        "name": "Microphthalmia with limb anomalies"
+      }
+    },
+    "name": "SPARC related modular calcium binding 1",
+    "ncbiId": "64093",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 57,
+        "name": "eyesight"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628842511,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 467,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "WNT4",
+    "aliases": [
+      "SERKAL",
+      "WNT-4"
+    ],
+    "diseases": {
+      "388": {
+        "icd_id": "Q51.8",
+        "name": "Mullerian aplasia and hyperandrogenism"
+      },
+      "389": {
+        "icd_id": "Q87.8",
+        "name": "46,xx sex reversal with dysgenesis of kidneys, adrenals, and lungs"
+      }
+    },
+    "name": "Wnt family member 4",
+    "ncbiId": "54361",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 29,
+        "name": "endocrine system"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 36,
+        "name": "muscle health"
+      },
+      {
+        "id": 3,
+        "name": "transcription regulation"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627991401,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment"
+    }
+  },
+  {
+    "id": 468,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "CRP",
+    "aliases": [
+      "PTX1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "C-reactive protein",
+    "ncbiId": "1401",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 22,
+        "name": "fat metabolism"
+      },
+      {
+        "id": 26,
+        "name": "inflammation"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1627991605,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 473,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "NGB",
+    "aliases": [
+
+    ],
+    "diseases": [
+
+    ],
+    "name": "neuroglobin",
+    "ncbiId": "58157",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      },
+      {
+        "id": 31,
+        "name": "nervous system"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 57,
+        "name": "eyesight"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628842164,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "10": "Gene regulates aging-related genes",
+      "13": "Modulation of gene activity protects against age-related impairment",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 480,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "FBN1",
+    "aliases": [
+      "ACMICD",
+      "ECTOL1",
+      "FBN",
+      "GPHYSD2",
+      "MASS",
+      "MFLS",
+      "MFS1",
+      "OCTD",
+      "SGS",
+      "SSKS",
+      "WMS",
+      "WMS2"
+    ],
+    "diseases": {
+      "24": {
+        "icd_id": "Q43.1",
+        "name": "Hirschsprung disease"
+      },
+      "358": {
+        "icd_id": "Q87.4",
+        "name": "Marfan syndrome"
+      },
+      "401": {
+        "icd_id": "Q77.8",
+        "name": "Acromicric dysplasia"
+      },
+      "402": {
+        "icd_id": "Q87.1",
+        "name": "Geleophysic dysplasia"
+      },
+      "403": {
+        "icd_id": "Q87.0",
+        "name": "Weill-marchesani syndrome"
+      },
+      "404": {
+        "icd_id": "L98.8",
+        "name": "Stiff skin syndrome"
+      },
+      "406": {
+        "icd_id": "E88.1",
+        "name": "Marfan lipodystrophy syndrome"
+      },
+      "407": {
+        "icd_id": "Q12.1",
+        "name": "Ectopia lentis 1, isolated, autosomal dominant"
+      }
+    },
+    "name": "fibrillin 1",
+    "ncbiId": "2200",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 61,
+        "name": "protein modification"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628009391,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals",
+      "10": "Gene regulates aging-related genes",
+      "15": "Gene activity modulation decreases mammalian lifespan",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 481,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "FBN2",
+    "aliases": [
+      "CCA",
+      "DA9",
+      "EOMD"
+    ],
+    "diseases": {
+      "358": {
+        "icd_id": "Q87.4",
+        "name": "Marfan syndrome"
+      },
+      "409": {
+        "icd_id": "Q68.8",
+        "name": "Arthrogryposis, distal, type 9"
+      }
+    },
+    "name": "fibrillin 2",
+    "ncbiId": "2201",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 35,
+        "name": "bone health"
+      },
+      {
+        "id": 57,
+        "name": "eyesight"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 7,
+        "name": "cell differentiation"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1627926727,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 483,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "FBLN1",
+    "aliases": [
+      "FBLN",
+      "FIBL1"
+    ],
+    "diseases": {
+      "399": {
+        "icd_id": "Q70.0",
+        "name": "Synpolydactyly 2"
+      }
+    },
+    "name": "fibulin 1",
+    "ncbiId": "2192",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 1,
+    "timestamp": 1628026872,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "9": "Age-related changes in gene expression/protein activity in humans"
+    }
+  },
+  {
+    "id": 485,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "FBLN5",
+    "aliases": [
+      "ADCL2",
+      "ARCL1A",
+      "ARMD3",
+      "DANCE",
+      "EVEC",
+      "FIBL-5",
+      "HNARMD",
+      "UP50"
+    ],
+    "diseases": {
+      "257": {
+        "icd_id": "Q82.8",
+        "name": "Cutis laxa, autosomal dominant 1"
+      },
+      "397": {
+        "icd_id": "Q82.8",
+        "name": "Cutis laxa, autosomal recessive, type ia"
+      },
+      "400": {
+        "icd_id": "Q82.8",
+        "name": "Cutis laxa, autosomal dominant 2"
+      }
+    },
+    "name": "fibulin 5",
+    "ncbiId": "10516",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 25,
+        "name": "oxidation/antioxidant function"
+      }
+    ],
+    "expressionChange": 0,
+    "timestamp": 1628027225,
+    "commentCause": {
+      "2": "Genomic, transcriptome, and proteomic associations with lifespan/age-related phenotype",
+      "14": "Other evidence"
+    }
+  },
+  {
+    "id": 534,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "BIRC5",
+    "aliases": [
+      "API4",
+      "EPR-1"
+    ],
+    "diseases": [
+
+    ],
+    "name": "baculoviral IAP repeat containing 5",
+    "ncbiId": "332",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 3,
+    "timestamp": 1627905441,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  },
+  {
+    "id": 1265,
+    "origin": {
+      "id": 10,
+      "phylum": "Metazoa",
+      "age": "800–900",
+      "order": 4
+    },
+    "homologueTaxon": "",
+    "symbol": "SMOC2",
+    "aliases": [
+      "DTDP1",
+      "MST117",
+      "MSTP117",
+      "MSTP140",
+      "SMAP2",
+      "bA270C4A.1",
+      "bA37D8.1",
+      "dJ421D16.1"
+    ],
+    "diseases": {
+      "590": {
+        "icd_id": "K00.5",
+        "name": "Dentin dysplasia, type i"
+      }
+    },
+    "name": "SPARC related modular calcium binding 2",
+    "ncbiId": "64094",
+    "uniprot": "",
+    "functionalClusters": [
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 2,
+        "name": "DNA metabolism"
+      },
+      {
+        "id": 30,
+        "name": "cardiovascular system"
+      },
+      {
+        "id": 55,
+        "name": "tissue regeneration"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628842460,
+    "commentCause": {
+      "5": "Gene activity modulation increases non-mammalian lifespan",
+      "9": "Age-related changes in gene expression/protein activity in humans",
+      "14": "Other evidence",
+      "17": "Modulation of gene activity enhances age-related deterioration"
+    }
+  },
+  {
+    "id": 69,
+    "origin": {
+      "id": 6,
+      "phylum": "Opisthokonta",
+      "age": "900–1100",
+      "order": 3
+    },
+    "homologueTaxon": "Tetrapoda",
+    "symbol": "BCL2",
+    "aliases": [
+      "Bcl-2",
+      "PPP1R50"
+    ],
+    "diseases": [
+
+    ],
+    "name": "B-cell CLL/lymphoma 2",
+    "ncbiId": "596",
+    "uniprot": "BCL2_HUMAN",
+    "functionalClusters": [
+      {
+        "id": 10,
+        "name": "immune function"
+      },
+      {
+        "id": 11,
+        "name": "mitochondrial function"
+      },
+      {
+        "id": 17,
+        "name": "intercellular matrix"
+      },
+      {
+        "id": 27,
+        "name": "signaling"
+      },
+      {
+        "id": 32,
+        "name": "autophagy"
+      },
+      {
+        "id": 37,
+        "name": "proteolysis"
+      },
+      {
+        "id": 4,
+        "name": "stress response"
+      },
+      {
+        "id": 56,
+        "name": "apoptosis"
+      },
+      {
+        "id": 5,
+        "name": "cell cycle"
+      },
+      {
+        "id": 6,
+        "name": "embryonic development"
+      },
+      {
+        "id": 8,
+        "name": "glucose metabolism"
+      }
+    ],
+    "expressionChange": 2,
+    "timestamp": 1628007388,
+    "commentCause": {
+      "8": "Age-related changes in gene expression/protein activity in mammals"
+    }
+  }
+]
